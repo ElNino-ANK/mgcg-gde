@@ -1,0 +1,128 @@
+--- camb/dark_energy.py
++++ camb/dark_energy.py
+@@ -232,3 +232,19 @@
+ 
+ # short names for models that support w/wa
+ F2003Class._class_names.update({"fluid": DarkEnergyFluid, "ppf": DarkEnergyPPF})
++
++
++@fortran_class
++class MGCGBackground(DarkEnergyModel):
++    """Background-only MGCG"""
++    _fortran_class_module_ = "DarkEnergyFluid"
++    _fortran_class_name_ = "TMGCGBackground"
++    _fields_ = [
++        ("Atilde", c_double),
++        ("Psi", c_double),
++    ]
++
++    def set_params(self, Atilde=0.0, Psi=0.0):
++        self.Atilde = Atilde
++        self.Psi = Psi
++        return self
+--- fortran/DarkEnergyFluid.f90
++++ fortran/DarkEnergyFluid.f90
+@@ -4,6 +4,8 @@
+     use results
+     use constants
+     use classes
++    use config, only: GlobalError, error_unsupported_params
++    use, intrinsic :: ieee_arithmetic, only: ieee_value, ieee_negative_inf
+     implicit none
+ 
+     type, extends(TDarkEnergyEqnOfState) :: TDarkEnergyFluid
+@@ -40,6 +42,18 @@
+     procedure :: PerturbationEvolve => TAxionEffectiveFluid_PerturbationEvolve
+     end type TAxionEffectiveFluid
+ 
++    ! MGCG background without perturbations.
++    type, extends(TDarkEnergyModel) :: TMGCGBackground
++        real(dl) :: Atilde = 0._dl
++        real(dl) :: Psi = 0._dl
++    contains
++        procedure :: Init => TMGCGBackground_Init
++        procedure :: BackgroundDensityAndPressure => TMGCGBackground_BackgroundDensityAndPressure
++        procedure, nopass :: PythonClass => TMGCGBackground_PythonClass
++        procedure, nopass :: SelfPointer => TMGCGBackground_SelfPointer
++    end type TMGCGBackground
++    public TMGCGBackground
++
+     contains
+ 
+ 
+@@ -290,4 +304,75 @@
+ 
+     end subroutine TAxionEffectiveFluid_PerturbedStressEnergy
+ 
++
++    function TMGCGBackground_PythonClass() result(name)
++        character(len=:), allocatable :: name
++        name = 'MGCGBackground'
++    end function TMGCGBackground_PythonClass
++
++    subroutine TMGCGBackground_SelfPointer(cptr, p)
++        use iso_c_binding
++        type(c_ptr) :: cptr
++        type(TMGCGBackground), pointer :: typed
++        class(TPythonInterfacedClass), pointer :: p
++        call c_f_pointer(cptr, typed)
++        p => typed
++    end subroutine TMGCGBackground_SelfPointer
++
++    subroutine TMGCGBackground_Init(this, State)
++        class(TMGCGBackground), intent(inout) :: this
++        class(TCAMBdata), intent(in), target :: State
++
++        select type (State)
++        type is (CAMBdata)
++            if (State%CP%WantCls .or. State%CP%WantTransfer .or. State%CP%WantTensors .or. State%CP%WantVectors) then
++                call GlobalError('MGCGBackground supports background calculations only; disable spectra and transfers', &
++                    error_unsupported_params)
++                return
++            end if
++        end select
++        this%is_cosmological_constant = this%Atilde == 0._dl .and. this%Psi == 0._dl
++        this%num_perturb_equations = 0
++    end subroutine TMGCGBackground_Init
++
++    subroutine TMGCGBackground_BackgroundDensityAndPressure(this, grhov, a, grhov_t, w)
++        class(TMGCGBackground), intent(inout) :: this
++        real(dl), intent(in) :: grhov, a
++        real(dl), intent(out) :: grhov_t
++        real(dl), optional, intent(out) :: w
++        real(dl) :: F, loga, log_ratio, rho_factor
++
++        if (this%Atilde == 0._dl .and. this%Psi == 0._dl) then
++            ! Native Lambda
++            grhov_t = grhov * a * a
++            if (present(w)) w = -1._dl
++            return
++        end if
++        if (a == 0._dl) then
++            ! our a²rho tends to 0
++            grhov_t = 0._dl
++            if (present(w)) w = -1._dl
++            return
++        end if
++
++        loga = log(a)
++        F = 1._dl - this%Psi * loga
++        if (F > 0._dl) then
++            !log(F)/(F-1)  to 1 at F=1 at Psi=0
++            log_ratio = 1._dl
++            if (F /= 1._dl) log_ratio = log(F)/(F - 1._dl)
++            rho_factor = exp(3._dl * this%Atilde * loga * log_ratio)
++        else if (F < 0._dl) then
++            rho_factor = -exp((-3._dl * this%Atilde / this%Psi) * log(-F))
++        else
++            rho_factor = 0._dl
++        end if
++        grhov_t = grhov * a * a * rho_factor
++        if (present(w)) then
++            ! -infinity is a chose  at F=0
++            w = ieee_value(1._dl, ieee_negative_inf)
++            if (F /= 0._dl) w = -1._dl - this%Atilde / F
++        end if
++    end subroutine TMGCGBackground_BackgroundDensityAndPressure
++
+     end module DarkEnergyFluid

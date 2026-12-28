@@ -1,0 +1,6 @@
+# Install the patched CAMB separately; see mgcg_code/README.txt.
+numpy
+scipy
+PyYAML
+cobaya==3.6.2
+Py-BOBYQA

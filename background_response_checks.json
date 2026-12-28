@@ -1,0 +1,533 @@
+{
+  "scope": "Distance-ladder-H0 benchmark under shared CMB-distance anchors; deterministic idealized background examples, no cosmological fit, posterior, likelihood or perturbation calculation.",
+  "anchors": {
+    "omega_m": 0.14314,
+    "omega_gamma": 2.469e-05,
+    "N_eff": 3.046,
+    "radiation_neutrino_factor": 0.22710731766023898,
+    "omega_r": 4.1769773884053336e-05,
+    "z_star": 1090.0,
+    "DM_star_Mpc": 13869.57,
+    "radiation_convention": "omega_r=2.469e-5*[1+(7/8)*(4/11)^(4/3)*3.046]; massless neutrinos",
+    "c_km_s": 299792.458,
+    "source_arxiv": [
+      "2606.11062",
+      "2502.14667"
+    ]
+  },
+  "H0_benchmark": {
+    "H0_km_s_Mpc": 73.5,
+    "q": 0.39704323022611593,
+    "source_DOI": "10.1051/0004-6361/202557993",
+    "interpretation": "Fixed central-value illustration. The quoted observational uncertainty is not propagated; no additional likelihood or measurement is imposed."
+  },
+  "flat_background": "H(z)^2/100^2=omega_m*(1+z)^3+omega_r*(1+z)^4+q*f(z); q=h^2-omega_m-omega_r",
+  "LCDM_reference": {
+    "z_dagger": null,
+    "zeta": null,
+    "alpha": null,
+    "q": 0.30878373039241275,
+    "H0_km_s_Mpc": 67.22837943653683,
+    "Omega_m0": 0.316705589137518,
+    "Omega_r0": 9.241805816745861e-05,
+    "Omega_DE0": 0.6832019928043147,
+    "DM_star_Mpc": 13869.570000000002,
+    "distance_anchor_residual_Mpc": 1.8189894035458565e-12,
+    "root_bracket_q": [
+      0.0,
+      0.57256
+    ],
+    "selected_branch": "lowest positive q; unique root within the recorded bracket",
+    "physical_domain": {
+      "q_critical": null,
+      "z_at_critical_minimum": null
+    },
+    "max_negative_dark_energy_to_dust_ratio": 0.0,
+    "other_branches": "LCDM distance is strictly decreasing in q; no additional positive-q root."
+  },
+  "plot": {
+    "z_range": [
+      0,
+      5
+    ],
+    "models": [
+      {
+        "z_dagger": 1.541209657363791,
+        "zeta": 0.0,
+        "alpha": null,
+        "endpoint": "abrupt limit",
+        "A_tilde": 0.0,
+        "Psi": -1.0722248392321871,
+        "w0": -1.0,
+        "q": 0.39704323022611593,
+        "H0_km_s_Mpc": 73.5,
+        "Omega_m0": 0.26496367254384745,
+        "Omega_r0": 7.731921677829301e-05,
+        "Omega_DE0": 0.7349590082393742,
+        "DM_star_Mpc": 13869.56999999997,
+        "distance_anchor_residual_Mpc": -2.9103830456733704e-11,
+        "root_bracket_z_dagger": [
+          1.0,
+          4.0
+        ],
+        "distance_residual_at_bracket_Mpc": [
+          329.3994538399256,
+          -218.87514011750682
+        ],
+        "root_description": "unique z_dagger root in [1,4] at fixed benchmark H0; D_M strictly decreases with z_dagger",
+        "physical_domain": {
+          "q_critical": 2.350739131318191,
+          "z_at_critical_minimum": 1.541209657363791
+        },
+        "max_negative_dark_energy_to_dust_ratio": 0.16902669170414514,
+        "early_background_bounds": {
+          "abs_rho_DE_over_matter_plus_radiation_at_zstar": 1.6201929361036584e-09,
+          "rho_Lambda_over_matter_plus_radiation_at_zstar": 1.260037146284069e-09,
+          "abs_H_model_over_H_Lambda_minus_one_at_zstar": 1.4401150404162309e-09,
+          "sup_z_ge_zstar_abs_H_Lambda_over_H_model_minus_one": 1.4401150424901621e-09,
+          "conditional_sound_horizon_fractional_bound": 1.4401150424901621e-09,
+          "monotonicity_condition_zeta_over_u_star_lt_3": 0.0,
+          "assumptions": "same early sound-speed function and same fixed z_star; idealized massless-neutrino radiation. Bound follows from positive integral weights, not a recombination/Boltzmann calculation."
+        },
+        "DM_ratio_minus_one_limit_z_to_zero": -0.08532817093147171,
+        "DM_at_z5_Mpc": 7939.013325483427,
+        "DM_fractional_difference_at_z5": -0.001323815555737573,
+        "H_ratio_minus_one_at_z0": 0.09328829009456552,
+        "H_fractional_difference_at_z5": -0.011346352692950146,
+        "minimum_H_fractional_difference_on_plotted_grid": -0.142909623748676
+      },
+      {
+        "z_dagger": 1.5934773354269707,
+        "zeta": 0.047619047619047616,
+        "alpha": 20.0,
+        "endpoint": "finite exact MGCG sector",
+        "A_tilde": 0.016655847784634397,
+        "Psi": -1.049318410431967,
+        "w0": -1.0166558477846344,
+        "q": 0.39704323022611593,
+        "H0_km_s_Mpc": 73.5,
+        "Omega_m0": 0.26496367254384745,
+        "Omega_r0": 7.731921677829301e-05,
+        "Omega_DE0": 0.7349590082393742,
+        "DM_star_Mpc": 13869.57000000001,
+        "distance_anchor_residual_Mpc": 1.0913936421275139e-11,
+        "root_bracket_z_dagger": [
+          1.0,
+          4.0
+        ],
+        "distance_residual_at_bracket_Mpc": [
+          330.0030308328387,
+          -202.20196701200803
+        ],
+        "root_description": "unique z_dagger root in [1,4] at fixed benchmark H0; D_M strictly decreases with z_dagger",
+        "physical_domain": {
+          "q_critical": 3.185005430170716,
+          "z_at_critical_minimum": 1.6349613857306076
+        },
+        "max_negative_dark_energy_to_dust_ratio": 0.12475599491680808,
+        "early_background_bounds": {
+          "abs_rho_DE_over_matter_plus_radiation_at_zstar": 1.769134654229536e-09,
+          "rho_Lambda_over_matter_plus_radiation_at_zstar": 1.260037146284069e-09,
+          "abs_H_model_over_H_Lambda_minus_one_at_zstar": 1.5145858994953534e-09,
+          "sup_z_ge_zstar_abs_H_Lambda_over_H_model_minus_one": 1.5145859017893238e-09,
+          "conditional_sound_horizon_fractional_bound": 1.5145859017893238e-09,
+          "monotonicity_condition_zeta_over_u_star_lt_3": 0.007881533700307348,
+          "assumptions": "same early sound-speed function and same fixed z_star; idealized massless-neutrino radiation. Bound follows from positive integral weights, not a recombination/Boltzmann calculation."
+        },
+        "DM_ratio_minus_one_limit_z_to_zero": -0.08532817093147171,
+        "DM_at_z5_Mpc": 7938.973707683749,
+        "DM_fractional_difference_at_z5": -0.0013287992169807028,
+        "H_ratio_minus_one_at_z0": 0.09328829009456552,
+        "H_fractional_difference_at_z5": -0.01130744010774587,
+        "minimum_H_fractional_difference_on_plotted_grid": -0.11565255289231458
+      },
+      {
+        "z_dagger": 1.8288940412029449,
+        "zeta": 0.2,
+        "alpha": 4.0,
+        "endpoint": "finite exact MGCG sector",
+        "A_tilde": 0.06410960154222907,
+        "Psi": -0.9616440231334361,
+        "w0": -1.064109601542229,
+        "q": 0.39704323022611593,
+        "H0_km_s_Mpc": 73.5,
+        "Omega_m0": 0.26496367254384745,
+        "Omega_r0": 7.731921677829301e-05,
+        "Omega_DE0": 0.7349590082393742,
+        "DM_star_Mpc": 13869.569999999972,
+        "distance_anchor_residual_Mpc": -2.7284841053187847e-11,
+        "root_bracket_z_dagger": [
+          1.0,
+          4.0
+        ],
+        "distance_residual_at_bracket_Mpc": [
+          350.8125052593423,
+          -151.61278482592934
+        ],
+        "root_description": "unique z_dagger root in [1,4] at fixed benchmark H0; D_M strictly decreases with z_dagger",
+        "physical_domain": {
+          "q_critical": 6.86227929201279,
+          "z_at_critical_minimum": 2.023856241738444
+        },
+        "max_negative_dark_energy_to_dust_ratio": 0.05790985255374923,
+        "early_background_bounds": {
+          "abs_rho_DE_over_matter_plus_radiation_at_zstar": 2.2969176867956845e-09,
+          "rho_Lambda_over_matter_plus_radiation_at_zstar": 1.260037146284069e-09,
+          "abs_H_model_over_H_Lambda_minus_one_at_zstar": 1.77847741588042e-09,
+          "sup_z_ge_zstar_abs_H_Lambda_over_H_model_minus_one": 1.778477419043402e-09,
+          "conditional_sound_horizon_fractional_bound": 1.778477419043402e-09,
+          "monotonicity_condition_zeta_over_u_star_lt_3": 0.033585424698645436,
+          "assumptions": "same early sound-speed function and same fixed z_star; idealized massless-neutrino radiation. Bound follows from positive integral weights, not a recombination/Boltzmann calculation."
+        },
+        "DM_ratio_minus_one_limit_z_to_zero": -0.08532817093147171,
+        "DM_at_z5_Mpc": 7939.04758052202,
+        "DM_fractional_difference_at_z5": -0.0013195064949214075,
+        "H_ratio_minus_one_at_z0": 0.09328829009456552,
+        "H_fractional_difference_at_z5": -0.010943303057705078,
+        "minimum_H_fractional_difference_on_plotted_grid": -0.06764827626585213
+      },
+      {
+        "z_dagger": 2.1354806094758594,
+        "zeta": 0.3333333333333333,
+        "alpha": 2.0,
+        "endpoint": "finite exact MGCG sector",
+        "A_tilde": 0.0972285752886343,
+        "Psi": -0.8750571775977087,
+        "w0": -1.0972285752886344,
+        "q": 0.39704323022611593,
+        "H0_km_s_Mpc": 73.5,
+        "Omega_m0": 0.26496367254384745,
+        "Omega_r0": 7.731921677829301e-05,
+        "Omega_DE0": 0.7349590082393742,
+        "DM_star_Mpc": 13869.569999999965,
+        "distance_anchor_residual_Mpc": -3.456079866737127e-11,
+        "root_bracket_z_dagger": [
+          1.0,
+          4.0
+        ],
+        "distance_residual_at_bracket_Mpc": [
+          379.38661024899193,
+          -110.49304995509192
+        ],
+        "root_description": "unique z_dagger root in [1,4] at fixed benchmark H0; D_M strictly decreases with z_dagger",
+        "physical_domain": {
+          "q_critical": 13.405531943327546,
+          "z_at_critical_minimum": 2.503826863651204
+        },
+        "max_negative_dark_energy_to_dust_ratio": 0.029648148092405114,
+        "early_background_bounds": {
+          "abs_rho_DE_over_matter_plus_radiation_at_zstar": 2.7926423574458414e-09,
+          "rho_Lambda_over_matter_plus_radiation_at_zstar": 1.260037146284069e-09,
+          "abs_H_model_over_H_Lambda_minus_one_at_zstar": 2.0263397513647183e-09,
+          "sup_z_ge_zstar_abs_H_Lambda_over_H_model_minus_one": 2.026339755470771e-09,
+          "conditional_sound_horizon_fractional_bound": 2.026339755470771e-09,
+          "monotonicity_condition_zeta_over_u_star_lt_3": 0.05695992608574839,
+          "assumptions": "same early sound-speed function and same fixed z_star; idealized massless-neutrino radiation. Bound follows from positive integral weights, not a recombination/Boltzmann calculation."
+        },
+        "DM_ratio_minus_one_limit_z_to_zero": -0.08532817093147171,
+        "DM_at_z5_Mpc": 7939.450987691241,
+        "DM_fractional_difference_at_z5": -0.0012687604996676205,
+        "H_ratio_minus_one_at_z0": 0.09328829009456552,
+        "H_fractional_difference_at_z5": -0.010243578412648446,
+        "minimum_H_fractional_difference_on_plotted_grid": -0.04242379064586233
+      }
+    ],
+    "distance_ratio_at_zero": "limit H0_LCDM/H0_benchmark, not zero fractional difference"
+  },
+  "root_validation": [
+    {
+      "zeta": 0.0,
+      "z_dagger": 1.541209657363791,
+      "transformed_DMstar_residual_Mpc": -2.9103830456733704e-11,
+      "power8_vs12_DMstar_relative": 3.934489829632482e-16,
+      "direct_vs_transformed_z_dagger_difference": 4.440892098500626e-16
+    },
+    {
+      "zeta": 0.047619047619047616,
+      "z_dagger": 1.5934773354269707,
+      "transformed_DMstar_residual_Mpc": -5.4569682106375694e-12,
+      "power8_vs12_DMstar_relative": 1.3114966098774922e-16,
+      "direct_vs_transformed_z_dagger_difference": 1.8207657603852567e-14
+    },
+    {
+      "zeta": 0.2,
+      "z_dagger": 1.8288940412029449,
+      "transformed_DMstar_residual_Mpc": -1.8189894035458565e-11,
+      "power8_vs12_DMstar_relative": 2.6229932197549878e-16,
+      "direct_vs_transformed_z_dagger_difference": 9.592326932761353e-14
+    },
+    {
+      "zeta": 0.3333333333333333,
+      "z_dagger": 2.1354806094758594,
+      "transformed_DMstar_residual_Mpc": -2.3646862246096134e-11,
+      "power8_vs12_DMstar_relative": 1.3114966098774939e-16,
+      "direct_vs_transformed_z_dagger_difference": 1.9273471707492718e-13
+    }
+  ],
+  "quadrature_validation": [
+    {
+      "z_dagger": 1.541209657363791,
+      "zeta": 0.0,
+      "H0_km_s_Mpc": 73.5,
+      "q": 0.39704323022611593,
+      "max_negative_dark_energy_to_dust_ratio": 0.16902669170414514,
+      "distance_checks": [
+        {
+          "z": 0.01,
+          "DM_tight_Mpc": 40.70678637414122,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 9.251225250050248e-15,
+          "power8_vs12_relative": 1.640783346235354e-14
+        },
+        {
+          "z": 1.0,
+          "DM_tight_Mpc": 3214.4584015652604,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 1.4146935317782543e-16,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.541208657363791,
+          "DM_tight_Mpc": 4346.428427811528,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 4.1850209517006487e-16,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.541209657363791,
+          "DM_tight_Mpc": 4346.430236357894,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 0.0,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.541210657363791,
+          "DM_tight_Mpc": 4346.432381183895,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 0.0,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 3.0,
+          "DM_tight_Mpc": 6467.019007698626,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 0.0,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 5.0,
+          "DM_tight_Mpc": 7939.013325483427,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 2.2912033636561427e-16,
+          "power8_vs12_relative": 2.291203363656142e-16
+        },
+        {
+          "z": 1090.0,
+          "DM_tight_Mpc": 13869.56999999997,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 0.0,
+          "power8_vs12_relative": 3.934489829632482e-16
+        }
+      ]
+    },
+    {
+      "z_dagger": 1.5934773354269707,
+      "zeta": 0.047619047619047616,
+      "H0_km_s_Mpc": 73.5,
+      "q": 0.39704323022611593,
+      "max_negative_dark_energy_to_dust_ratio": 0.12475599491680808,
+      "distance_checks": [
+        {
+          "z": 0.01,
+          "DM_tight_Mpc": 40.71050206188993,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 2.408589738977525e-14,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.0,
+          "DM_tight_Mpc": 3230.290900436378,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 1.4077597495167774e-16,
+          "power8_vs12_relative": 2.815519499033554e-16
+        },
+        {
+          "z": 1.5934763354269708,
+          "DM_tight_Mpc": 4467.0562900391815,
+          "ordinary_vs_tight_relative": 4.171762571620661e-09,
+          "direct_vs_transformed_relative": 2.0360045692751963e-16,
+          "power8_vs12_relative": 2.036004569275196e-16
+        },
+        {
+          "z": 1.5934773354269707,
+          "DM_tight_Mpc": 4467.058118983816,
+          "ordinary_vs_tight_relative": 4.37089281974752e-12,
+          "direct_vs_transformed_relative": 6.108011207025597e-16,
+          "power8_vs12_relative": 2.0360037356751986e-16
+        },
+        {
+          "z": 1.5934783354269706,
+          "DM_tight_Mpc": 4467.060091137102,
+          "ordinary_vs_tight_relative": 4.606863618836516e-12,
+          "direct_vs_transformed_relative": 6.108008510412136e-16,
+          "power8_vs12_relative": 2.036002836804045e-16
+        },
+        {
+          "z": 3.0,
+          "DM_tight_Mpc": 6467.434479476992,
+          "ordinary_vs_tight_relative": 7.336782109114526e-12,
+          "direct_vs_transformed_relative": 6.6094602301690646e-15,
+          "power8_vs12_relative": 1.4062681340785242e-16
+        },
+        {
+          "z": 5.0,
+          "DM_tight_Mpc": 7938.973707683769,
+          "ordinary_vs_tight_relative": 1.4372675863543103e-11,
+          "direct_vs_transformed_relative": 2.176654057559199e-15,
+          "power8_vs12_relative": 3.4368221961461023e-16
+        },
+        {
+          "z": 1090.0,
+          "DM_tight_Mpc": 13869.57000000001,
+          "ordinary_vs_tight_relative": 4.088538221428683e-11,
+          "direct_vs_transformed_relative": 1.1803469488897433e-15,
+          "power8_vs12_relative": 1.3114966098774922e-16
+        }
+      ]
+    },
+    {
+      "z_dagger": 1.8288940412029449,
+      "zeta": 0.2,
+      "H0_km_s_Mpc": 73.5,
+      "q": 0.39704323022611593,
+      "max_negative_dark_energy_to_dust_ratio": 0.05790985255374923,
+      "distance_checks": [
+        {
+          "z": 0.01,
+          "DM_tight_Mpc": 40.721084796459785,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 5.234703883590103e-16,
+          "power8_vs12_relative": 1.6402072168582593e-14
+        },
+        {
+          "z": 1.0,
+          "DM_tight_Mpc": 3272.062786689297,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 0.0,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.828893041202945,
+          "DM_tight_Mpc": 4934.06137695408,
+          "ordinary_vs_tight_relative": 6.14948280456698e-11,
+          "direct_vs_transformed_relative": 1.8432983140845769e-16,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.8288940412029449,
+          "DM_tight_Mpc": 4934.06303735387,
+          "ordinary_vs_tight_relative": 1.8923294124365772e-12,
+          "direct_vs_transformed_relative": 5.529893081345926e-16,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 1.8288950412029448,
+          "DM_tight_Mpc": 4934.064706388738,
+          "ordinary_vs_tight_relative": 1.9240334819309684e-12,
+          "direct_vs_transformed_relative": 7.373188281015393e-16,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 3.0,
+          "DM_tight_Mpc": 6469.739823278908,
+          "ordinary_vs_tight_relative": 2.1224270809097897e-12,
+          "direct_vs_transformed_relative": 1.4057670425949066e-16,
+          "power8_vs12_relative": 0.0
+        },
+        {
+          "z": 5.0,
+          "DM_tight_Mpc": 7939.047580522015,
+          "ordinary_vs_tight_relative": 4.629700100667815e-12,
+          "direct_vs_transformed_relative": 0.0,
+          "power8_vs12_relative": 1.1455967388384471e-16
+        },
+        {
+          "z": 1090.0,
+          "DM_tight_Mpc": 13869.569999999972,
+          "ordinary_vs_tight_relative": 4.2099041177067574e-14,
+          "direct_vs_transformed_relative": 6.557483049387468e-16,
+          "power8_vs12_relative": 2.6229932197549878e-16
+        }
+      ]
+    },
+    {
+      "z_dagger": 2.1354806094758594,
+      "zeta": 0.3333333333333333,
+      "H0_km_s_Mpc": 73.5,
+      "q": 0.39704323022611593,
+      "max_negative_dark_energy_to_dust_ratio": 0.029648148092405114,
+      "distance_checks": [
+        {
+          "z": 0.01,
+          "DM_tight_Mpc": 40.72846577136493,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 1.2037637028281423e-14,
+          "power8_vs12_relative": 3.2623740931718156e-14
+        },
+        {
+          "z": 1.0,
+          "DM_tight_Mpc": 3297.9878530799133,
+          "ordinary_vs_tight_relative": 0.0,
+          "direct_vs_transformed_relative": 1.3788630254104373e-16,
+          "power8_vs12_relative": 5.515452101641746e-16
+        },
+        {
+          "z": 2.1354796094758592,
+          "DM_tight_Mpc": 5433.684220274912,
+          "ordinary_vs_tight_relative": 1.5019920877821006e-11,
+          "direct_vs_transformed_relative": 2.510712800660997e-15,
+          "power8_vs12_relative": 3.3476170675479947e-16
+        },
+        {
+          "z": 2.1354806094758594,
+          "DM_tight_Mpc": 5433.68564650592,
+          "ordinary_vs_tight_relative": 1.1934251713311574e-13,
+          "direct_vs_transformed_relative": 1.0042848566601595e-15,
+          "power8_vs12_relative": 3.347616188867197e-16
+        },
+        {
+          "z": 2.1354816094758595,
+          "DM_tight_Mpc": 5433.687073364816,
+          "ordinary_vs_tight_relative": 1.20012008856331e-13,
+          "direct_vs_transformed_relative": 5.021422964700039e-16,
+          "power8_vs12_relative": 3.347615309800025e-16
+        },
+        {
+          "z": 3.0,
+          "DM_tight_Mpc": 6473.268820268744,
+          "ordinary_vs_tight_relative": 1.1731755579229392e-13,
+          "direct_vs_transformed_relative": 9.835004677198283e-16,
+          "power8_vs12_relative": 1.4050006681711832e-16
+        },
+        {
+          "z": 5.0,
+          "DM_tight_Mpc": 7939.45098769124,
+          "ordinary_vs_tight_relative": 2.1879785933302231e-13,
+          "direct_vs_transformed_relative": 8.018769713775681e-16,
+          "power8_vs12_relative": 2.291077061078765e-16
+        },
+        {
+          "z": 1090.0,
+          "DM_tight_Mpc": 13869.569999999965,
+          "ordinary_vs_tight_relative": 1.0835584990807865e-12,
+          "direct_vs_transformed_relative": 7.868979659264964e-16,
+          "power8_vs12_relative": 1.3114966098774939e-16
+        }
+      ]
+    }
+  ],
+  "largest_relative_distance_disagreement": 4.171762571620661e-09,
+  "integration_warnings": [],
+  "method": "At fixed H0=73.5 and fixed physical densities, solve the unique z_dagger root in [1,4]. Direct scipy quad in z, split at z_dagger; independent log-redshift endpoint transformation |x|=X*t^k with k=8,12.",
+  "interpretation": "The common distance and physical densities isolate the late-time background response while preserving the chosen early anchors. They do not constitute a full CMB fit or validate compressed likelihoods, perturbative stability, or the inference implementation. Early sound-horizon statements are conditional integral bounds only."
+}

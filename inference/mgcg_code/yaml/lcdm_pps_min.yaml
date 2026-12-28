@@ -1,0 +1,56 @@
+# Configure local paths with inference/prepare_configs.py or inference/run_checks/run_checks.py.
+packages_path: __PACKAGES_PATH__
+
+theory:
+  camb:
+    path: __CAMB_PATH__
+    extra_args:
+      num_massive_neutrinos: 1
+      mnu: 0.06
+      nnu: 3.044
+      WantCls: false
+      WantTransfer: false
+
+likelihood:
+  bao.desi_dr2.desi_bao_all: null
+  sn.pantheonplusshoes:
+    use_abs_mag: true
+  likelihood_cmb3_zw.CMB3ZW:
+    python_path: __CMB_LIKELIHOOD_PATH__
+
+params:
+  H0:
+    prior: {min: 40, max: 100}
+    ref: 68.75
+    proposal: 0.5
+    latex: H_0
+  ombh2:
+    prior: {min: 0.005, max: 0.1}
+    ref: 0.0222
+    proposal: 0.0002
+    latex: \omega_b
+  omch2:
+    prior: {min: 0.01, max: 0.99}
+    ref: 0.1190
+    proposal: 0.002
+    latex: \omega_c
+  Mb:
+    prior: {min: -20.0, max: -18.0}
+    ref: -19.398
+    proposal: 0.02
+    latex: M_b
+  omegam:
+    latex: \Omega_m
+
+prior:
+  bbn: "lambda ombh2: -0.5*((ombh2-0.0222)/0.0005)**2"
+
+sampler:
+  minimize:
+    method: bobyqa
+    best_of: 4
+    covmat: chains/lcdm_pps.covmat
+    max_evals: 100000
+
+
+output: chains/lcdm_pps_min

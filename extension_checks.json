@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "scope": "Only new derivative, matched-background ordering, and proper-time impulse checks.",
+  "excluded": [
+    "chains",
+    "likelihoods",
+    "parameter inference",
+    "perturbation stability"
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "scipy": "1.17.0"
+  },
+  "derivatives": {
+    "method": "Independent central finite differences away from F=0.",
+    "zdag": 3.0,
+    "shape_step": 1e-05,
+    "location_step": 1e-05,
+    "relative_error_tolerance": 1e-06,
+    "cases": [
+      {
+        "zeta": 0.047619047619047616,
+        "z": 0.5,
+        "F": 0.707518749639422,
+        "shape_analytic": -0.34033738130073804,
+        "shape_finite_difference": -0.34033738129934926,
+        "shape_relative_error": 4.080591959060821e-12,
+        "location_analytic": 0.0034919659394313783,
+        "location_finite_difference": 0.003491965938628993,
+        "location_relative_error": 2.2978032490234896e-10,
+        "passed": true
+      },
+      {
+        "zeta": 0.047619047619047616,
+        "z": 3.5,
+        "F": -0.0849625007211563,
+        "shape_analytic": 2.1924202632877234,
+        "shape_finite_difference": 2.192420263508188,
+        "shape_relative_error": 1.0055760713768408e-10,
+        "location_analytic": 0.09751322544184272,
+        "location_finite_difference": 0.09751322544993,
+        "location_relative_error": 8.293522041097043e-11,
+        "passed": true
+      },
+      {
+        "zeta": 0.2,
+        "z": 20.0,
+        "F": -1.1961587113893803,
+        "shape_analytic": -0.18564812359358482,
+        "shape_finite_difference": -0.1856481235851248,
+        "shape_relative_error": 4.557013723697284e-11,
+        "location_analytic": 0.06863525064751692,
+        "location_finite_difference": 0.06863525064959575,
+        "location_relative_error": 3.028798183236144e-11,
+        "passed": true
+      },
+      {
+        "zeta": 1.0,
+        "z": 3.5,
+        "F": -0.0849625007211563,
+        "shape_analytic": 0.20947889329457295,
+        "shape_finite_difference": 0.20947889331560107,
+        "shape_relative_error": 1.0038301881417439e-10,
+        "location_analytic": 0.19565875241761257,
+        "location_finite_difference": 0.19565875242211203,
+        "location_relative_error": 2.2996448190807212e-11,
+        "passed": true
+      },
+      {
+        "zeta": 3.0,
+        "z": 0.5,
+        "F": 0.707518749639422,
+        "shape_analytic": -0.1225402744355718,
+        "shape_finite_difference": -0.12254027443592273,
+        "shape_relative_error": 2.863773742245958e-12,
+        "location_analytic": 0.07920995091058407,
+        "location_finite_difference": 0.07920995091226235,
+        "location_relative_error": 2.1187773678296433e-11,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "matched_background": {
+    "method": "Matched physical densities, direct Friedmann evaluation, and split quadrature.",
+    "parameters": {
+      "zdag": 3.0,
+      "rho_m0": 0.3,
+      "rho_r0": 9e-05,
+      "rho_DE0": 0.6999099999999999,
+      "H0": 1.0,
+      "c": 1.0
+    },
+    "scope_note": "Checks representative points; analytic inequalities, not sampling, establish the general ordering.",
+    "cases": [
+      {
+        "zeta": 0.047619047619047616,
+        "z": 0.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": 0.9836592141689872,
+        "H_minus_H_Lambda": -0.004376735278015964,
+        "D_M_minus_D_M_Lambda": 0.000881665159971623,
+        "distance_combined_quadrature_error_estimate": 9.801128094542438e-15,
+        "maximum_dust_ratio_or_abrupt_bound": 0.02809456908005355,
+        "passed": true
+      },
+      {
+        "zeta": 0.047619047619047616,
+        "z": 2.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": 0.8945530308834146,
+        "H_minus_H_Lambda": -0.010028897436046513,
+        "D_M_minus_D_M_Lambda": 0.003955723588100035,
+        "distance_combined_quadrature_error_estimate": 1.0806500897348177e-12,
+        "maximum_dust_ratio_or_abrupt_bound": 0.02809456908005355,
+        "passed": true
+      },
+      {
+        "zeta": 0.047619047619047616,
+        "z": 3.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -0.8892232781596748,
+        "H_minus_H_Lambda": -0.12628373703064444,
+        "D_M_minus_D_M_Lambda": 0.007280298596244794,
+        "distance_combined_quadrature_error_estimate": 2.2244893402530577e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.02809456908005355,
+        "passed": true
+      },
+      {
+        "zeta": 0.047619047619047616,
+        "z": 6.0,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -0.9577226050820918,
+        "H_minus_H_Lambda": -0.0674638903571676,
+        "D_M_minus_D_M_Lambda": 0.012029802104525755,
+        "distance_combined_quadrature_error_estimate": 2.5121292206863497e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.02809456908005355,
+        "passed": true
+      },
+      {
+        "zeta": 0.2,
+        "z": 0.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": 0.933141685335772,
+        "H_minus_H_Lambda": -0.018001265052977722,
+        "D_M_minus_D_M_Lambda": 0.003686135930058121,
+        "distance_combined_quadrature_error_estimate": 9.832263974750822e-15,
+        "maximum_dust_ratio_or_abrupt_bound": 0.01626644804263918,
+        "passed": true
+      },
+      {
+        "zeta": 0.2,
+        "z": 2.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": 0.6262468931685662,
+        "H_minus_H_Lambda": -0.0356713732823799,
+        "D_M_minus_D_M_Lambda": 0.015905713648149744,
+        "distance_combined_quadrature_error_estimate": 6.042522161704196e-13,
+        "maximum_dust_ratio_or_abrupt_bound": 0.01626644804263918,
+        "passed": true
+      },
+      {
+        "zeta": 0.2,
+        "z": 3.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -0.610724661289898,
+        "H_minus_H_Lambda": -0.1074746407476006,
+        "D_M_minus_D_M_Lambda": 0.019538703217897524,
+        "distance_combined_quadrature_error_estimate": 2.2175507239049066e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.01626644804263918,
+        "passed": true
+      },
+      {
+        "zeta": 0.2,
+        "z": 6.0,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -0.8340784496366461,
+        "H_minus_H_Lambda": -0.0631897666109893,
+        "D_M_minus_D_M_Lambda": 0.023768703257975865,
+        "distance_combined_quadrature_error_estimate": 2.474100751423864e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.01626644804263918,
+        "passed": true
+      },
+      {
+        "zeta": 1.0,
+        "z": 0.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": 0.707518749639422,
+        "H_minus_H_Lambda": -0.0806952703267454,
+        "D_M_minus_D_M_Lambda": 0.01795727552859072,
+        "distance_combined_quadrature_error_estimate": 9.990705452450129e-15,
+        "maximum_dust_ratio_or_abrupt_bound": 0.003224554907899671,
+        "passed": true
+      },
+      {
+        "zeta": 1.0,
+        "z": 2.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": 0.09632253897119791,
+        "H_minus_H_Lambda": -0.08685407428143277,
+        "D_M_minus_D_M_Lambda": 0.06507663702010769,
+        "distance_combined_quadrature_error_estimate": 1.6264248798161915e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.003224554907899671,
+        "passed": true
+      },
+      {
+        "zeta": 1.0,
+        "z": 3.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -0.0849625007211563,
+        "H_minus_H_Lambda": -0.07215050425485536,
+        "D_M_minus_D_M_Lambda": 0.06929500699606583,
+        "distance_combined_quadrature_error_estimate": 7.360441924972156e-11,
+        "maximum_dust_ratio_or_abrupt_bound": 0.003224554907899671,
+        "passed": true
+      },
+      {
+        "zeta": 1.0,
+        "z": 6.0,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -0.4036774610288021,
+        "H_minus_H_Lambda": -0.0483257407838682,
+        "D_M_minus_D_M_Lambda": 0.07224348100868183,
+        "distance_combined_quadrature_error_estimate": 7.361196745421732e-11,
+        "maximum_dust_ratio_or_abrupt_bound": 0.003224554907899671,
+        "passed": true
+      },
+      {
+        "zeta": 0.0,
+        "z": 0.5,
+        "expected": "equality below abrupt switch",
+        "rho_DE_over_rho0": 1.0,
+        "H_minus_H_Lambda": 0.0,
+        "D_M_minus_D_M_Lambda": 0.0,
+        "distance_combined_quadrature_error_estimate": 9.791339644936335e-15,
+        "maximum_dust_ratio_or_abrupt_bound": 0.03645364583333333,
+        "passed": true
+      },
+      {
+        "zeta": 0.0,
+        "z": 2.5,
+        "expected": "equality below abrupt switch",
+        "rho_DE_over_rho0": 1.0,
+        "H_minus_H_Lambda": 0.0,
+        "D_M_minus_D_M_Lambda": 0.0,
+        "distance_combined_quadrature_error_estimate": 1.1779437834236946e-12,
+        "maximum_dust_ratio_or_abrupt_bound": 0.03645364583333333,
+        "passed": true
+      },
+      {
+        "zeta": 0.0,
+        "z": 3.5,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -1.0,
+        "H_minus_H_Lambda": -0.13378436043210762,
+        "D_M_minus_D_M_Lambda": 0.003207935477629986,
+        "distance_combined_quadrature_error_estimate": 1.4713911381912493e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.03645364583333333,
+        "passed": true
+      },
+      {
+        "zeta": 0.0,
+        "z": 6.0,
+        "expected": "rho_DE < rho0; H < H_Lambda; D_M > D_M_Lambda",
+        "rho_DE_over_rho0": -1.0,
+        "H_minus_H_Lambda": -0.0689257469445419,
+        "D_M_minus_D_M_Lambda": 0.00815165837421672,
+        "distance_combined_quadrature_error_estimate": 1.471466841753332e-10,
+        "maximum_dust_ratio_or_abrupt_bound": 0.03645364583333333,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "proper_time_impulse": {
+    "method": "Density-variable quadrature of -(1/3) integral d(rho)/H_zeta, retaining B(x).",
+    "units": "8*pi*G/3 = 1; hence 1/(4*pi*G) = 2/3.",
+    "parameters": {
+      "rho0": 1.0,
+      "rho_m_dagger": 2.0,
+      "rho_r_dagger": 0.2,
+      "L": 1.3862943611198906,
+      "fixed_x_window": [
+        -0.2,
+        0.2
+      ]
+    },
+    "background": "B(x) = rho_m_dagger*exp(-3*x) + rho_r_dagger*exp(-4*x)",
+    "common_H_squared_lower_bound": 0.1874890650114971,
+    "H_minus": 1.0954451150103324,
+    "H_plus": 1.7888543819998317,
+    "predicted_abrupt_coefficient": -0.4622728446596662,
+    "incorrect_coefficient_using_central_H": -0.4494665749754947,
+    "terminal_relative_deviation_tolerance": 0.0011,
+    "convergence_deviation_note": "Finite-zeta deviation is physical truncation error, not quadrature uncertainty.",
+    "cases": [
+      {
+        "zeta": 0.05,
+        "endpoint_density": 0.9077342598123527,
+        "finite_zeta_proper_time_integral": -0.4140044379856837,
+        "quadrature_error_estimate": 4.596372593487039e-15,
+        "absolute_deviation_from_abrupt_limit": 0.04826840667398252,
+        "relative_deviation_from_abrupt_limit": 0.1044154058184374,
+        "frozen_background_control_numeric": -0.41739868802822183,
+        "frozen_background_control_exact": -0.4173986880282217,
+        "frozen_background_control_absolute_error": 1.1102230246251565e-16,
+        "actual_background_minus_frozen_integral": 0.0033942500425381272,
+        "quadrature_control_passed": true
+      },
+      {
+        "zeta": 0.01,
+        "endpoint_density": 0.9808254933595171,
+        "finite_zeta_proper_time_integral": -0.4519638133145535,
+        "quadrature_error_estimate": 5.0178063183920325e-15,
+        "absolute_deviation_from_abrupt_limit": 0.01030903134511274,
+        "relative_deviation_from_abrupt_limit": 0.022300750442528026,
+        "frozen_background_control_numeric": -0.4528830244257216,
+        "frozen_background_control_exact": -0.4528830244257215,
+        "frozen_background_control_absolute_error": 1.1102230246251565e-16,
+        "actual_background_minus_frozen_integral": 0.0009192111111681056,
+        "quadrature_control_passed": true
+      },
+      {
+        "zeta": 0.002,
+        "endpoint_density": 0.9961353427392813,
+        "finite_zeta_proper_time_integral": -0.46018141628251774,
+        "quadrature_error_estimate": 8.118225819160938e-15,
+        "absolute_deviation_from_abrupt_limit": 0.0020914283771484854,
+        "relative_deviation_from_abrupt_limit": 0.004524229362181621,
+        "frozen_background_control_numeric": -0.46037745828476206,
+        "frozen_background_control_exact": -0.46037745828476206,
+        "frozen_background_control_absolute_error": 0.0,
+        "actual_background_minus_frozen_integral": 0.00019604200224432322,
+        "quadrature_control_passed": true
+      },
+      {
+        "zeta": 0.0004,
+        "endpoint_density": 0.9992258709236772,
+        "finite_zeta_proper_time_integral": -0.46185334073850876,
+        "quadrature_error_estimate": 5.127602128879403e-15,
+        "absolute_deviation_from_abrupt_limit": 0.00041950392115747137,
+        "relative_deviation_from_abrupt_limit": 0.0009074812115912148,
+        "frozen_background_control_numeric": -0.4618930634997415,
+        "frozen_background_control_exact": -0.46189306349974146,
+        "frozen_background_control_absolute_error": 5.551115123125783e-17,
+        "actual_background_minus_frozen_integral": 3.9722761232763304e-05,
+        "quadrature_control_passed": true
+      }
+    ],
+    "deviations_decrease": true,
+    "distinguishes_incorrect_central_H_conversion": true,
+    "passed": true
+  },
+  "passed": true
+}

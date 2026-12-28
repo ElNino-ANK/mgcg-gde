@@ -1,0 +1,17 @@
+{
+  "conservation_relative_residual_alpha_-0.5": 1.9590892217300757e-10,
+  "sound_speed_relative_residual_alpha_-0.5": 4.685042283188621e-10,
+  "conservation_relative_residual_alpha_0": 2.294039400845059e-10,
+  "sound_speed_relative_residual_alpha_0": 2.631779238981835e-10,
+  "conservation_relative_residual_alpha_2": 4.3390803956125757e-10,
+  "sound_speed_relative_residual_alpha_2": 3.509626405436281e-10,
+  "conservation_relative_residual_alpha_20": 1.3041228833799383e-10,
+  "sound_speed_relative_residual_alpha_20": 5.103841415048355e-10,
+  "crossing_events_and_matter_ratio": "passed for alpha=-0.5,0,2,20",
+  "fixed_A_log_limit_max_error": 9.014399671158912e-08,
+  "fixed_As_constant_limit_max_error": 5.4000004912069244e-08,
+  "constant_w_limit_max_error": 5.7951530241240334e-09,
+  "step_limit_max_error": 3.322365981217601e-07,
+  "reported_MAP_sound_speed_today": -0.7344464220619217,
+  "scope": "Analytic background checks only; no cosmological chains or likelihoods rerun."
+}

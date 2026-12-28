@@ -1,0 +1,84 @@
+theory:
+  camb:
+    path: <CAMB_DIR>
+    extra_args:
+      dark_energy_model: MGCGBackground
+      num_massive_neutrinos: 1
+      mnu: 0.06
+      nnu: 3.044
+      WantCls: false
+      WantTransfer: false
+likelihood:
+  bao.desi_dr2.desi_bao_all: null
+  sn.pantheonplusshoes:
+    use_abs_mag: true
+  likelihood_cmb3_zw.CMB3ZW:
+    python_path: inference/mgcg_code/cmb_spa
+prior:
+  bbn: 'lambda ombh2: -0.5*((ombh2-0.0222)/0.0005)**2'
+params:
+  H0:
+    prior:
+      min: 40
+      max: 100
+    ref: 69
+    proposal: 0.5
+    latex: H_0
+  ombh2:
+    prior:
+      min: 0.005
+      max: 0.1
+    ref: 0.0224
+    proposal: 0.0002
+    latex: \omega_b
+  omch2:
+    prior:
+      min: 0.01
+      max: 0.99
+    ref: 0.12
+    proposal: 0.002
+    latex: \omega_c
+  zdagger:
+    prior:
+      min: 1.0
+      max: 4.0
+    ref: 2.8
+    proposal: 0.2
+    latex: z_\dagger
+  n:
+    prior:
+      min: 0.0
+      max: 1.0
+    ref: 0.08
+    proposal: 0.03
+    latex: \zeta
+  Mb:
+    prior:
+      min: -20.0
+      max: -18.0
+    ref:
+      dist: norm
+      loc: -19.25
+      scale: 0.02
+    proposal: 0.02
+    latex: M_b
+  Psi:
+    value: 'lambda zdagger: -1/np.log(1+zdagger)'
+    latex: \Psi
+  Atilde:
+    value: 'lambda Psi, n: -Psi*n/3'
+    latex: \tilde{\mathcal{A}}
+  alpha:
+    derived: 'lambda n: (1.0/n - 1.0) if n > 0 else np.inf'
+    latex: \alpha
+  w0:
+    derived: 'lambda Atilde: -1-Atilde'
+    latex: w_0
+  omegam:
+    latex: \Omega_m
+sampler:
+  mcmc:
+    Rminus1_stop: 0.003
+    max_tries: 4096
+packages_path: <PACKAGES_DIR>
+output: mgcg_pps_zd
