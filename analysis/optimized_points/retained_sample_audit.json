@@ -1,0 +1,57 @@
+{
+  "lcdm_pps": {
+    "total_rows": 21760,
+    "discarded_rows": 6528,
+    "retained_rows": 15232,
+    "retained_weight": 44951.0,
+    "Omega_DE0_lower_bound_min": 0.6871454918429166,
+    "all_retained_certified_positive_DE": true,
+    "rows_requiring_exact_DE_check": 0,
+    "quantiles_158655_50_841345": {
+      "H0": [
+        68.493839,
+        68.764546,
+        69.037078
+      ],
+      "omegam": [
+        0.2950176795499775,
+        0.298416664,
+        0.3017744
+      ]
+    }
+  },
+  "mgcg_pps_zd": {
+    "total_rows": 50880,
+    "discarded_rows": 15264,
+    "retained_rows": 35616,
+    "retained_weight": 136702.0,
+    "Omega_DE0_lower_bound_min": 0.6864963039694802,
+    "all_retained_certified_positive_DE": true,
+    "rows_requiring_exact_DE_check": 0,
+    "quantiles_158655_50_841345": {
+      "H0": [
+        69.21128327181441,
+        69.635381,
+        70.08228311349767
+      ],
+      "omegam": [
+        0.29159156,
+        0.29560438,
+        0.299652420440638
+      ],
+      "zdagger": [
+        2.4884179355933,
+        2.8463725,
+        3.4540685009036856
+      ],
+      "n": [
+        0.030301079133938875,
+        0.08020883514285716,
+        0.1475186423088077
+      ]
+    },
+    "sufficient_H2_bound_max": 0.06484431392709067,
+    "all_retained_pass_sufficient_H2_bound": true,
+    "note": "This sufficient bound is diagnostic only; it is NOT added as a hard prior."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "lcdm_pps": {
+    "rows": 21760,
+    "retained_rows": 15232,
+    "omega_m_range": [
+      0.28546954,
+      0.31276286
+    ],
+    "positive_DE_lower_bound_min": 0.6871454918429166,
+    "neutrino_omega_inferred_range": [
+      0.0006448574507933041,
+      0.0006448756836416603
+    ],
+    "max_chi2_component_sum_rounding_residual": 9.940000006114502e-05,
+    "max_posterior_accounting_rounding_residual": 2.989999995151038e-05,
+    "max_BBN_prior_rounding_residual": 1.483822004599844e-06,
+    "flat_prior_constant_range": [
+      2.4134106,
+      2.4134106
+    ]
+  },
+  "mgcg_pps_zd": {
+    "rows": 50880,
+    "retained_rows": 35616,
+    "omega_m_range": [
+      0.27927247,
+      0.31341221
+    ],
+    "positive_DE_lower_bound_min": 0.6864963039694802,
+    "neutrino_omega_inferred_range": [
+      0.0006448570149100996,
+      0.0006448759686729227
+    ],
+    "max_chi2_component_sum_rounding_residual": 9.93999999838735e-05,
+    "max_posterior_accounting_rounding_residual": 2.9899999977267555e-05,
+    "max_BBN_prior_rounding_residual": 1.2395279934684922e-06,
+    "flat_prior_constant_range": [
+      3.5120229,
+      3.5120229
+    ],
+    "mapping_max_absolute_residual": {
+      "Psi": 1.494332391160924e-08,
+      "Atilde": 2.1445018122401294e-09,
+      "alpha": 0.0052489963272819296,
+      "w0": 5.113128276335033e-08
+    },
+    "stronger_conservative_all_redshift_positive_H2_bound_max": 0.06484431392709067,
+    "manuscript_approx_bound_max": 0.06442438714249728,
+    "all_finite": true,
+    "zeta_range": [
+      4.9786221e-06,
+      0.4417703
+    ],
+    "zdagger_range": [
+      2.239478,
+      3.9999212
+    ],
+    "prior_positive_DE_counterexample": {
+      "H0": 40,
+      "ombh2": 0.0222,
+      "omch2": 0.99,
+      "Omega_bc": 6.326249999999999,
+      "remark": "Within rectangular priors but Omega_DE<0 by flatness."
+    }
+  }
+}

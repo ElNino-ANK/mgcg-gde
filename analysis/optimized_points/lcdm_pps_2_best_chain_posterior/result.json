@@ -1,0 +1,209 @@
+{
+  "seed_label": "best_chain_posterior",
+  "directory": "analysis/optimized_points/lcdm_pps_2_best_chain_posterior",
+  "log": "analysis/optimized_points/lcdm_pps_2_best_chain_posterior/runtime.log",
+  "candidates": [
+    {
+      "label": "starting_point",
+      "params": {
+        "H0": 68.785709,
+        "ombh2": 0.022589236,
+        "omch2": 0.11783027,
+        "Mb": -19.397474
+      },
+      "finite_posterior": true,
+      "minuslogpost": 751.572129401108,
+      "chi2_data": 1497.7114188512662,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 10.339607564638907,
+        "sn.pantheonplusshoes": 1481.9927718178228,
+        "likelihood_cmb3_zw.CMB3ZW": 5.37903946880439
+      },
+      "support_logfactor": 0.0,
+      "minuslogpriors": {
+        "0": 2.4134106480829303,
+        "bbn": 0.3030093273919963
+      },
+      "derived": {
+        "omegam": 0.29814045189195826,
+        "chi2__BAO": 10.339607564638907,
+        "chi2__SN": 1481.9927718178228
+      },
+      "physically_accepted": true,
+      "Omega_DE0": 0.7017831932218781
+    },
+    {
+      "label": "cobaya_minimum",
+      "params": {
+        "H0": 68.76484860729322,
+        "ombh2": 0.02258998277104425,
+        "omch2": 0.11785874560937633,
+        "Mb": -19.397976526698844
+      },
+      "finite_posterior": true,
+      "minuslogpost": 751.5623027514505,
+      "chi2_data": 1497.6894379598898,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 10.377047203343396,
+        "sn.pantheonplusshoes": 1482.1469832158061,
+        "likelihood_cmb3_zw.CMB3ZW": 5.165407540740174
+      },
+      "support_logfactor": 0.0,
+      "minuslogpriors": {
+        "0": 2.4134106480829303,
+        "bbn": 0.3041731234227035
+      },
+      "derived": {
+        "omegam": 0.2983831652996203,
+        "chi2__BAO": 10.377047203343396,
+        "chi2__SN": 1482.1469832158061
+      },
+      "physically_accepted": true,
+      "Omega_DE0": 0.7015404334814009
+    }
+  ],
+  "seed_evaluation": {
+    "label": "starting_point",
+    "params": {
+      "H0": 68.785709,
+      "ombh2": 0.022589236,
+      "omch2": 0.11783027,
+      "Mb": -19.397474
+    },
+    "finite_posterior": true,
+    "minuslogpost": 751.572129401108,
+    "chi2_data": 1497.7114188512662,
+    "chi2_components": {
+      "bao.desi_dr2.desi_bao_all": 10.339607564638907,
+      "sn.pantheonplusshoes": 1481.9927718178228,
+      "likelihood_cmb3_zw.CMB3ZW": 5.37903946880439
+    },
+    "support_logfactor": 0.0,
+    "minuslogpriors": {
+      "0": 2.4134106480829303,
+      "bbn": 0.3030093273919963
+    },
+    "derived": {
+      "omegam": 0.29814045189195826,
+      "chi2__BAO": 10.339607564638907,
+      "chi2__SN": 1481.9927718178228
+    },
+    "physically_accepted": true,
+    "Omega_DE0": 0.7017831932218781
+  },
+  "sampler_settings": {
+    "minimize": {
+      "method": "bobyqa",
+      "ignore_prior": false,
+      "best_of": 1,
+      "seed": 1730,
+      "max_evals": 2000,
+      "covmat": "inference/run_checks/baseline/lcdm_pps.covmat",
+      "override_bobyqa": {
+        "rhoend": 0.0001,
+        "seek_global_minimum": false,
+        "do_logging": true
+      }
+    }
+  },
+  "termination": {
+    "converged": true,
+    "exception": null,
+    "flag": 0,
+    "msg": "Success: rho has reached rhoend",
+    "nf": 88,
+    "nx": 88,
+    "nruns": 1,
+    "f": 751.5623027514505,
+    "x": [
+      -0.2818798649029669,
+      0.010264245341318756,
+      0.1173356539470111,
+      -0.138026341138716
+    ],
+    "gradient": [
+      7.66719164213024e-06,
+      1.5334176921562493e-05,
+      5.927361669020683e-06,
+      -2.3742735041398262e-05
+    ],
+    "hessian": [
+      [
+        0.9842707534386058,
+        -0.6074270772060885,
+        0.7791093499852179,
+        -0.5832854430279145
+      ],
+      [
+        -0.6074270772060885,
+        0.9597274044406778,
+        -0.5938088900940406,
+        0.11431499738121963
+      ],
+      [
+        0.7791093499852179,
+        -0.5938088900940406,
+        1.0478063316281652,
+        -0.09453075848580952
+      ],
+      [
+        -0.5832854430279145,
+        0.11431499738121963,
+        -0.09453075848580952,
+        0.9105410234278742
+      ]
+    ],
+    "status": "local_refinement_converged"
+  },
+  "cobaya_minimum_row": {
+    "weight": 1.0,
+    "minuslogpost": 751.5623027514505,
+    "H0": 68.76484860729322,
+    "ombh2": 0.02258998277104425,
+    "omch2": 0.11785874560937633,
+    "Mb": -19.397976526698844,
+    "omegam": 0.2983831652996203,
+    "chi2__BAO": 10.377047203343396,
+    "chi2__SN": 1482.1469832158061,
+    "minuslogprior": 2.717583771505634,
+    "minuslogprior__0": 2.4134106480829303,
+    "minuslogprior__bbn": 0.3041731234227035,
+    "chi2": 1497.6894379598898,
+    "chi2__bao.desi_dr2.desi_bao_all": 10.377047203343396,
+    "chi2__sn.pantheonplusshoes": 1482.1469832158061,
+    "chi2__likelihood_cmb3_zw.CMB3ZW": 5.165407540740174,
+    "chi2__positive_de_prior.PositiveDE": -0.0
+  },
+  "elapsed_seconds": 2.070570542004134,
+  "best_finite_candidate": {
+    "label": "cobaya_minimum",
+    "params": {
+      "H0": 68.76484860729322,
+      "ombh2": 0.02258998277104425,
+      "omch2": 0.11785874560937633,
+      "Mb": -19.397976526698844
+    },
+    "finite_posterior": true,
+    "minuslogpost": 751.5623027514505,
+    "chi2_data": 1497.6894379598898,
+    "chi2_components": {
+      "bao.desi_dr2.desi_bao_all": 10.377047203343396,
+      "sn.pantheonplusshoes": 1482.1469832158061,
+      "likelihood_cmb3_zw.CMB3ZW": 5.165407540740174
+    },
+    "support_logfactor": 0.0,
+    "minuslogpriors": {
+      "0": 2.4134106480829303,
+      "bbn": 0.3041731234227035
+    },
+    "derived": {
+      "omegam": 0.2983831652996203,
+      "chi2__BAO": 10.377047203343396,
+      "chi2__SN": 1482.1469832158061
+    },
+    "physically_accepted": true,
+    "Omega_DE0": 0.7015404334814009
+  },
+  "delta_minuslogpost_vs_start": -0.00982664965749791,
+  "delta_chi2_data_vs_start": -0.021980891376415457
+}

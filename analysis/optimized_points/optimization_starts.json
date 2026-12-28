@@ -1,0 +1,98 @@
+{
+  "lcdm_pps": {
+    "seeds": [
+      {
+        "label": "recorded_optimum",
+        "params": {
+          "H0": 68.693751,
+          "ombh2": 0.022572157,
+          "omch2": 0.1179939,
+          "Mb": -19.400078
+        }
+      },
+      {
+        "label": "best_chain_posterior",
+        "params": {
+          "H0": 68.785709,
+          "ombh2": 0.022589236,
+          "omch2": 0.11783027,
+          "Mb": -19.397474
+        }
+      }
+    ],
+    "covmat_path": "inference/run_checks/baseline/lcdm_pps.covmat",
+    "recorded_point": {
+      "weight": 1.0,
+      "minuslogpost": 751.59668,
+      "H0": 68.693751,
+      "ombh2": 0.022572157,
+      "omch2": 0.1179939,
+      "Mb": -19.400078,
+      "omegam": 0.29924976,
+      "chi2__BAO": 10.53827,
+      "chi2__SN": 1482.674,
+      "minuslogprior": 2.6904121,
+      "minuslogprior__0": 2.4134106,
+      "minuslogprior__bbn": 0.27700144,
+      "chi2": 1497.8125,
+      "chi2__bao.desi_dr2.desi_bao_all": 10.53827,
+      "chi2__sn.pantheonplusshoes": 1482.674,
+      "chi2__likelihood_cmb3_zw.CMB3ZW": 4.6002659
+    },
+    "best_chain_row_zero_based": 9867,
+    "best_chain_minuslogpost": 751.57212
+  },
+  "mgcg_pps_zd": {
+    "seeds": [
+      {
+        "label": "recorded_optimum",
+        "params": {
+          "H0": 69.618849,
+          "ombh2": 0.022354851,
+          "omch2": 0.12109081,
+          "zdagger": 2.3899786,
+          "n": 0.047191306,
+          "Mb": -19.374243
+        }
+      },
+      {
+        "label": "best_chain_posterior",
+        "params": {
+          "H0": 69.635223,
+          "ombh2": 0.022332801,
+          "omch2": 0.12125696,
+          "zdagger": 2.3497927,
+          "n": 0.051673337,
+          "Mb": -19.373405
+        }
+      }
+    ],
+    "covmat_path": "inference/run_checks/baseline/mgcg_pps_zd.covmat",
+    "recorded_point": {
+      "weight": 1.0,
+      "minuslogpost": 747.73018,
+      "H0": 69.618849,
+      "ombh2": 0.022354851,
+      "omch2": 0.12109081,
+      "zdagger": 2.3899786,
+      "n": 0.047191306,
+      "Mb": -19.374243,
+      "Psi": -0.81911915,
+      "Atilde": 0.012885101,
+      "alpha": 20.190344,
+      "w0": -1.0128851,
+      "omegam": 0.297291,
+      "chi2__BAO": 11.951791,
+      "chi2__SN": 1476.0088,
+      "minuslogprior": 3.5599809,
+      "minuslogprior__0": 3.5120229,
+      "minuslogprior__bbn": 0.047957956,
+      "chi2": 1488.3404,
+      "chi2__bao.desi_dr2.desi_bao_all": 11.951791,
+      "chi2__sn.pantheonplusshoes": 1476.0088,
+      "chi2__likelihood_cmb3_zw.CMB3ZW": 0.37977304
+    },
+    "best_chain_row_zero_based": 40651,
+    "best_chain_minuslogpost": 747.7785
+  }
+}

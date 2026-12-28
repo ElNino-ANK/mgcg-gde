@@ -1,0 +1,22 @@
+ -log(Like) = 747.7027576434632
+  chi-sq    = 1495.4055152869264
+
+    1  6.961512544e+01   H0                                   H_0
+    2  2.234651332e-02   ombh2                                \omega_b
+    3  1.212417089e-01   omch2                                \omega_c
+    4  2.330875786e+00   zdagger                              z_\dagger
+    5  4.138162668e-02   n                                    \zeta
+    6  -1.937414839e+01  Mb                                   M_b
+
+
+    7  -8.310926602e-01  Psi                                  \Psi
+    8  1.146398873e-02   Atilde                               \tilde{\mathcal{A}}
+    9  2.316531394e+01   alpha                                \alpha
+   10  -1.011463989e+00  w0                                   w_0
+   11  2.976169653e-01   omegam                               \Omega_m
+   12  1.204112120e+01   chi2__BAO                            \chi^2_\mathrm{BAO}
+   13  1.475705094e+03   chi2__SN                             \chi^2_\mathrm{SN}
+   14  1.204112120e+01   chi2__bao.desi_dr2.desi_bao_all      \chi^2_{\rm bao.desi\ dr2.desi\ bao\ all}
+   15  1.475705094e+03   chi2__sn.pantheonplusshoes           \chi^2_{\rm sn.pantheonplusshoes}
+   16  5.493891691e-01   chi2__likelihood_cmb3_zw.CMB3ZW      \chi^2_{\rm likelihood\ cmb3\ zw.CMB3ZW}
+   17  -0.0              chi2__positive_de_prior.PositiveDE   \chi^2_{\rm positive\ de\ prior.PositiveDE}

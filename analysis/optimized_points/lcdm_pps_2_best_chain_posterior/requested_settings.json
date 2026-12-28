@@ -1,0 +1,27 @@
+{
+  "sampler": {
+    "minimize": {
+      "method": "bobyqa",
+      "ignore_prior": false,
+      "best_of": 1,
+      "seed": 1730,
+      "max_evals": 2000,
+      "covmat": "inference/run_checks/baseline/lcdm_pps.covmat",
+      "override_bobyqa": {
+        "rhoend": 0.0001,
+        "seek_global_minimum": false,
+        "do_logging": true
+      }
+    }
+  },
+  "seed": {
+    "label": "best_chain_posterior",
+    "params": {
+      "H0": 68.785709,
+      "ombh2": 0.022589236,
+      "omch2": 0.11783027,
+      "Mb": -19.397474
+    }
+  },
+  "model": "lcdm_pps"
+}

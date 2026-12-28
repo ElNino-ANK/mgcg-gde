@@ -1,0 +1,219 @@
+{
+  "lcdm_pps": {
+    "sampled_point": {
+      "H0": 68.693751,
+      "ombh2": 0.022572157,
+      "omch2": 0.1179939,
+      "Mb": -19.400078
+    },
+    "chi2_reproduced": {
+      "bao.desi_dr2.desi_bao_all": 10.538270911169999,
+      "sn.pantheonplusshoes": 1482.6740033312512,
+      "likelihood_cmb3_zw.CMB3ZW": 4.600268137301734,
+      "bao.desi_dr2.desi_bao_all_minus_stored": 9.111699981190213e-07,
+      "sn.pantheonplusshoes_minus_stored": 3.331251264171442e-06,
+      "likelihood_cmb3_zw.CMB3ZW_minus_stored": 2.237301734098196e-06
+    },
+    "chi2_total": 1497.812542379723,
+    "minuslogpost": 751.5966835032424,
+    "negative_logpriors": [
+      2.4134106480829303,
+      0.27700166529799697
+    ],
+    "stored": {
+      "weight": 1.0,
+      "minuslogpost": 751.59668,
+      "H0": 68.693751,
+      "ombh2": 0.022572157,
+      "omch2": 0.1179939,
+      "Mb": -19.400078,
+      "omegam": 0.29924976,
+      "chi2__BAO": 10.53827,
+      "chi2__SN": 1482.674,
+      "minuslogprior": 2.6904121,
+      "minuslogprior__0": 2.4134106,
+      "minuslogprior__bbn": 0.27700144,
+      "chi2": 1497.8125,
+      "chi2__bao.desi_dr2.desi_bao_all": 10.53827,
+      "chi2__sn.pantheonplusshoes": 1482.674,
+      "chi2__likelihood_cmb3_zw.CMB3ZW": 4.6002659
+    },
+    "delta_chi2": 4.237972302689741e-05,
+    "PPS_retained_measurements": 1657,
+    "PPS_calibrators": 77,
+    "CAMB_params": {
+      "H0": 68.693751,
+      "ombh2": 0.022572157,
+      "omch2": 0.1179939,
+      "omnuh2": 0.000644866570625114
+    },
+    "CAMB_derived": {
+      "age": 13.727438616445307,
+      "zstar": 1089.5114346766622,
+      "rstar": 144.80565485938223,
+      "thetastar": 1.0425191687503375,
+      "DAstar": 13.88997528294468,
+      "zdrag": 1060.2708774231805,
+      "rdrag": 147.4082313672999,
+      "kd": 0.1406696880985289,
+      "thetad": 0.1607858682764501,
+      "zeq": 3359.750423282644,
+      "keq": 0.010253323410093055,
+      "thetaeq": 0.8226420145824187,
+      "thetarseq": 0.45415858717943947
+    },
+    "BAO_observables": {
+      "0.295": {
+        "H_km_s_Mpc": 79.83809849546633,
+        "DM_Mpc": 1198.5291626495232
+      },
+      "0.51": {
+        "H_km_s_Mpc": 90.38840338845695,
+        "DM_Mpc": 1958.224402331254
+      },
+      "0.706": {
+        "H_km_s_Mpc": 101.59150748791171,
+        "DM_Mpc": 2571.8198779405147
+      },
+      "0.934": {
+        "H_km_s_Mpc": 116.30307812754995,
+        "DM_Mpc": 3200.986665945381
+      },
+      "1.321": {
+        "H_km_s_Mpc": 144.82030166437778,
+        "DM_Mpc": 4095.53538609929
+      },
+      "1.484": {
+        "H_km_s_Mpc": 157.9981669080004,
+        "DM_Mpc": 4418.595835187683
+      },
+      "2.33": {
+        "H_km_s_Mpc": 235.57271526922588,
+        "DM_Mpc": 5732.6359624315555
+      }
+    }
+  },
+  "mgcg_pps_zd": {
+    "sampled_point": {
+      "H0": 69.618849,
+      "ombh2": 0.022354851,
+      "omch2": 0.12109081,
+      "zdagger": 2.3899786,
+      "n": 0.047191306,
+      "Mb": -19.374243
+    },
+    "chi2_reproduced": {
+      "bao.desi_dr2.desi_bao_all": 11.951795152020988,
+      "sn.pantheonplusshoes": 1476.0088309457542,
+      "likelihood_cmb3_zw.CMB3ZW": 0.37976895614855066,
+      "bao.desi_dr2.desi_bao_all_minus_stored": 4.152020988357208e-06,
+      "sn.pantheonplusshoes_minus_stored": 3.094575413342682e-05,
+      "likelihood_cmb3_zw.CMB3ZW_minus_stored": -4.083851449343534e-06
+    },
+    "chi2_total": 1488.3403950539239,
+    "minuslogpost": 747.730178128115,
+    "negative_logpriors": [
+      3.5120229367510403,
+      0.047957664401998466
+    ],
+    "stored": {
+      "weight": 1.0,
+      "minuslogpost": 747.73018,
+      "H0": 69.618849,
+      "ombh2": 0.022354851,
+      "omch2": 0.12109081,
+      "zdagger": 2.3899786,
+      "n": 0.047191306,
+      "Mb": -19.374243,
+      "Psi": -0.81911915,
+      "Atilde": 0.012885101,
+      "alpha": 20.190344,
+      "w0": -1.0128851,
+      "omegam": 0.297291,
+      "chi2__BAO": 11.951791,
+      "chi2__SN": 1476.0088,
+      "minuslogprior": 3.5599809,
+      "minuslogprior__0": 3.5120229,
+      "minuslogprior__bbn": 0.047957956,
+      "chi2": 1488.3404,
+      "chi2__bao.desi_dr2.desi_bao_all": 11.951791,
+      "chi2__sn.pantheonplusshoes": 1476.0088,
+      "chi2__likelihood_cmb3_zw.CMB3ZW": 0.37977304
+    },
+    "delta_chi2": -4.946076160194934e-06,
+    "PPS_retained_measurements": 1657,
+    "PPS_calibrators": 77,
+    "CAMB_params": {
+      "H0": 69.618849,
+      "ombh2": 0.022354851,
+      "omch2": 0.12109081,
+      "omnuh2": 0.000644866570625114
+    },
+    "CAMB_derived": {
+      "age": 13.659052150425582,
+      "zstar": 1090.0520252717563,
+      "rstar": 144.1716036243364,
+      "thetastar": 1.0420961457344045,
+      "DAstar": 13.83476987363131,
+      "zdrag": 1059.9900175834237,
+      "rdrag": 146.83131815645532,
+      "kd": 0.1411160421392272,
+      "thetad": 0.16091685862684865,
+      "zeq": 3428.5979855493038,
+      "keq": 0.010463359192333656,
+      "thetaeq": 0.8093449039995236,
+      "thetarseq": 0.4473705234224959
+    },
+    "BAO_observables": {
+      "0.295": {
+        "H_km_s_Mpc": 80.60887364311502,
+        "DM_Mpc": 1184.9911036119634
+      },
+      "0.51": {
+        "H_km_s_Mpc": 91.11978960000009,
+        "DM_Mpc": 1938.0459249329986
+      },
+      "0.706": {
+        "H_km_s_Mpc": 102.33150403931086,
+        "DM_Mpc": 2546.9791865459893
+      },
+      "0.934": {
+        "H_km_s_Mpc": 117.09498627253564,
+        "DM_Mpc": 3171.759899672611
+      },
+      "1.321": {
+        "H_km_s_Mpc": 145.77090400530184,
+        "DM_Mpc": 4060.394779383017
+      },
+      "1.484": {
+        "H_km_s_Mpc": 159.0316961156479,
+        "DM_Mpc": 4381.3524325566195
+      },
+      "2.33": {
+        "H_km_s_Mpc": 236.73056851930724,
+        "DM_Mpc": 5687.18589201798
+      }
+    }
+  },
+  "inputs_sha256": {
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_LRG+ELG_LOPnotqso_GCcomb_cov.txt": "8c8f5270dc3db24cbecd9aee1e463819a93e4fbfb0805fdf18357c39e5a8e95a",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_ELG_LOPnotqso_GCcomb_z1.1-1.6_cov.txt": "8d1afedca817a80f44c9dd492101d6653f1f353a59da6f24a6bcb0f0d80ad6bc",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_Lya_GCcomb_cov.txt": "02a049dbf3a1cd391189948516378a694abfd8d5b5cba1a15e97c6c5cf972357",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_LRG+ELG_LOPnotqso_GCcomb_mean.txt": "c34585b9afdb683e68c2522e9715950fd24b63435ceb8a94ae52acd5d2626f4a",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_Lya_GCcomb_mean.txt": "9b4ab92080d038d0a0a5d76b9abead4e3919d7227e343d1e7feab7103e1f30cb",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_ELG_LOPnotqso_GCcomb_z1.1-1.6_mean.txt": "75d2dd246d2f17145f202fccf80da0bd723a67270a76f83b5be204161e204794",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.6-0.8_cov.txt": "16fa8c323f54139ef1249a24f8f9c8663dbac7890d5a6d9c3b97e84ee89847ae",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.4-0.6_cov.txt": "1fc0b21fd34a0e194f3fce2601ea3d1f411b03c7c1006c5b865b9f66991b8740",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_BGS_BRIGHT-21.35_GCcomb_mean.txt": "06fc72ca4f4b4a03973c514bf7568c856716ff76a8c05df02e42b93aca769d59",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.4-0.6_mean.txt": "86336445497058eee24ecf255e8a7486d8b46d709daa7a919566a58818dbed0c",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_QSO_GCcomb_cov.txt": "7445c6bca01e2732b15ff29e832cc7b682c27d096f3b3ae8a171b63b20e8f6da",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_QSO_GCcomb_mean.txt": "9bffdd0bf27615ab5225e5232fcdf53e16318bf9d06b031a2756d6e89368dadd",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.6-0.8_mean.txt": "6d2f38d0727b2aefcd82fdd5a1c6df5a7d34ad8459437c195d575b5ad0c6ab32",
+    "data/bao_data/desi_bao_dr2/desi_gaussian_bao_BGS_BRIGHT-21.35_GCcomb_cov.txt": "06d7260009fa0030171753fe2f8ece92c5e167da5fdf57f3a98aa2dfe9dc142f",
+    "data/sn_data/PantheonPlus/Pantheon+SH0ES_STAT+SYS.cov": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "data/sn_data/PantheonPlus/config.dataset": "80e7104bec01b27ab1d1ad0adcc66effc3df28138c5e5da992d775b5171b93cb",
+    "data/sn_data/PantheonPlus/Pantheon+SH0ES.dat": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8"
+  }
+}

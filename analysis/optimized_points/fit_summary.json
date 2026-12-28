@@ -1,0 +1,71 @@
+{
+  "objective": "Local negative log posterior including the BBN prior and positive-present-dark-energy support guard",
+  "selection": "Higher-posterior point among two local starts per model; not a certified global likelihood minimum",
+  "models": {
+    "lcdm_pps": {
+      "label": "cobaya_minimum",
+      "params": {
+        "H0": 68.76484860729322,
+        "ombh2": 0.02258998277104425,
+        "omch2": 0.11785874560937633,
+        "Mb": -19.397976526698844
+      },
+      "finite_posterior": true,
+      "minuslogpost": 751.5623027514505,
+      "chi2_data": 1497.6894379598898,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 10.377047203343396,
+        "sn.pantheonplusshoes": 1482.1469832158061,
+        "likelihood_cmb3_zw.CMB3ZW": 5.165407540740174
+      },
+      "support_logfactor": 0.0,
+      "minuslogpriors": {
+        "0": 2.4134106480829303,
+        "bbn": 0.3041731234227035
+      },
+      "derived": {
+        "omegam": 0.2983831652996203,
+        "chi2__BAO": 10.377047203343396,
+        "chi2__SN": 1482.1469832158061
+      },
+      "physically_accepted": true,
+      "Omega_DE0": 0.7015404334814009
+    },
+    "mgcg_pps_zd": {
+      "label": "cobaya_minimum",
+      "params": {
+        "H0": 69.61512543752009,
+        "ombh2": 0.022346513320168154,
+        "omch2": 0.12124170888463884,
+        "zdagger": 2.330875786242768,
+        "n": 0.041381626683467024,
+        "Mb": -19.37414839376789
+      },
+      "finite_posterior": true,
+      "minuslogpost": 747.7027576434632,
+      "chi2_data": 1488.2956048014776,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 12.041121204858612,
+        "sn.pantheonplusshoes": 1475.7050944275436,
+        "likelihood_cmb3_zw.CMB3ZW": 0.5493891690752915
+      },
+      "support_logfactor": 0.0,
+      "minuslogpriors": {
+        "0": 3.5120229367510403,
+        "bbn": 0.042932305973391593
+      },
+      "derived": {
+        "Psi": -0.8310926602280903,
+        "Atilde": 0.01146398873497611,
+        "alpha": 23.165313936281887,
+        "w0": -1.0114639887349761,
+        "omegam": 0.2976169653317265,
+        "chi2__BAO": 12.041121204858612,
+        "chi2__SN": 1475.7050944275436
+      },
+      "physically_accepted": true,
+      "Omega_DE0": 0.7023084883755887
+    }
+  },
+  "difference_data_chi2_mgcg_minus_lcdm": -9.393833158412235
+}

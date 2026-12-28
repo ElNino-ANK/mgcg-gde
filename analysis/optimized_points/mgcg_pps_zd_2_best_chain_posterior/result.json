@@ -1,0 +1,267 @@
+{
+  "seed_label": "best_chain_posterior",
+  "directory": "analysis/optimized_points/mgcg_pps_zd_2_best_chain_posterior",
+  "log": "analysis/optimized_points/mgcg_pps_zd_2_best_chain_posterior/runtime.log",
+  "candidates": [
+    {
+      "label": "starting_point",
+      "params": {
+        "H0": 69.635223,
+        "ombh2": 0.022332801,
+        "omch2": 0.12125696,
+        "zdagger": 2.3497927,
+        "n": 0.051673337,
+        "Mb": -19.373405
+      },
+      "finite_posterior": true,
+      "minuslogpost": 747.7783299602299,
+      "chi2_data": 1488.462069624554,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 11.811498714259905,
+        "sn.pantheonplusshoes": 1476.0592332658237,
+        "likelihood_cmb3_zw.CMB3ZW": 0.5913376444703754
+      },
+      "support_logfactor": 0.0,
+      "minuslogpriors": {
+        "0": 3.5120229367510403,
+        "bbn": 0.03527221120199913
+      },
+      "derived": {
+        "Psi": -0.8271993309093413,
+        "Atilde": 0.01424804993075097,
+        "alpha": 18.352340260122933,
+        "w0": -1.014248049930751,
+        "omegam": 0.297448371840123,
+        "chi2__BAO": 11.811498714259905,
+        "chi2__SN": 1476.0592332658237
+      },
+      "physically_accepted": true,
+      "Omega_DE0": 0.7024771248908952
+    },
+    {
+      "label": "cobaya_minimum",
+      "params": {
+        "H0": 69.61512543752009,
+        "ombh2": 0.022346513320168154,
+        "omch2": 0.12124170888463884,
+        "zdagger": 2.330875786242768,
+        "n": 0.041381626683467024,
+        "Mb": -19.37414839376789
+      },
+      "finite_posterior": true,
+      "minuslogpost": 747.7027576434632,
+      "chi2_data": 1488.2956048014776,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 12.041121204858612,
+        "sn.pantheonplusshoes": 1475.7050944275436,
+        "likelihood_cmb3_zw.CMB3ZW": 0.5493891690752915
+      },
+      "support_logfactor": 0.0,
+      "minuslogpriors": {
+        "0": 3.5120229367510403,
+        "bbn": 0.042932305973391593
+      },
+      "derived": {
+        "Psi": -0.8310926602280903,
+        "Atilde": 0.01146398873497611,
+        "alpha": 23.165313936281887,
+        "w0": -1.0114639887349761,
+        "omegam": 0.2976169653317265,
+        "chi2__BAO": 12.041121204858612,
+        "chi2__SN": 1475.7050944275436
+      },
+      "physically_accepted": true,
+      "Omega_DE0": 0.7023084883755887
+    }
+  ],
+  "seed_evaluation": {
+    "label": "starting_point",
+    "params": {
+      "H0": 69.635223,
+      "ombh2": 0.022332801,
+      "omch2": 0.12125696,
+      "zdagger": 2.3497927,
+      "n": 0.051673337,
+      "Mb": -19.373405
+    },
+    "finite_posterior": true,
+    "minuslogpost": 747.7783299602299,
+    "chi2_data": 1488.462069624554,
+    "chi2_components": {
+      "bao.desi_dr2.desi_bao_all": 11.811498714259905,
+      "sn.pantheonplusshoes": 1476.0592332658237,
+      "likelihood_cmb3_zw.CMB3ZW": 0.5913376444703754
+    },
+    "support_logfactor": 0.0,
+    "minuslogpriors": {
+      "0": 3.5120229367510403,
+      "bbn": 0.03527221120199913
+    },
+    "derived": {
+      "Psi": -0.8271993309093413,
+      "Atilde": 0.01424804993075097,
+      "alpha": 18.352340260122933,
+      "w0": -1.014248049930751,
+      "omegam": 0.297448371840123,
+      "chi2__BAO": 11.811498714259905,
+      "chi2__SN": 1476.0592332658237
+    },
+    "physically_accepted": true,
+    "Omega_DE0": 0.7024771248908952
+  },
+  "sampler_settings": {
+    "minimize": {
+      "method": "bobyqa",
+      "ignore_prior": false,
+      "best_of": 1,
+      "seed": 1732,
+      "max_evals": 2000,
+      "covmat": "inference/run_checks/baseline/mgcg_pps_zd.covmat",
+      "override_bobyqa": {
+        "rhoend": 0.0001,
+        "seek_global_minimum": false,
+        "do_logging": true
+      }
+    }
+  },
+  "termination": {
+    "converged": true,
+    "exception": null,
+    "flag": 0,
+    "msg": "Success: rho has reached rhoend",
+    "nf": 172,
+    "nx": 172,
+    "nruns": 1,
+    "f": 747.7027576434632,
+    "x": [
+      -0.21109903992323018,
+      0.15616381267616475,
+      -0.04577668118353359,
+      -0.1497587599274294,
+      -0.700739213307197,
+      -0.2006258145515127
+    ],
+    "gradient": [
+      -0.08101778068213034,
+      0.0749168954820213,
+      -0.05809688068332616,
+      0.07973735640175234,
+      0.024628600146822992,
+      -0.026352250400736035
+    ],
+    "hessian": [
+      [
+        1752.171534797854,
+        1224.239341520972,
+        1017.9176229377831,
+        461.41494833921064,
+        123.01301669212076,
+        -1063.2304093213013
+      ],
+      [
+        1224.239341520972,
+        3575.3831682642826,
+        635.4570284578427,
+        822.335120067036,
+        -1352.4137690834712,
+        -1204.1812584032377
+      ],
+      [
+        1017.9176229377831,
+        635.4570284578427,
+        452.73802122717166,
+        -420.43996654010436,
+        126.21575010955758,
+        -580.022820337791
+      ],
+      [
+        461.41494833921064,
+        822.335120067036,
+        -420.43996654010436,
+        1967.3276037566072,
+        -1391.3293955966792,
+        98.20422402993722
+      ],
+      [
+        123.01301669212076,
+        -1352.4137690834712,
+        126.21575010955758,
+        -1391.3293955966792,
+        1216.0708548024486,
+        211.50299008096295
+      ],
+      [
+        -1063.2304093213013,
+        -1204.1812584032377,
+        -580.022820337791,
+        98.20422402993722,
+        211.50299008096295,
+        713.5852310839148
+      ]
+    ],
+    "status": "local_refinement_converged"
+  },
+  "cobaya_minimum_row": {
+    "weight": 1.0,
+    "minuslogpost": 747.7027576434632,
+    "H0": 69.61512543752009,
+    "ombh2": 0.022346513320168154,
+    "omch2": 0.12124170888463884,
+    "zdagger": 2.330875786242768,
+    "n": 0.041381626683467024,
+    "Mb": -19.37414839376789,
+    "Psi": -0.8310926602280903,
+    "Atilde": 0.01146398873497611,
+    "alpha": 23.165313936281887,
+    "w0": -1.0114639887349761,
+    "omegam": 0.2976169653317265,
+    "chi2__BAO": 12.041121204858612,
+    "chi2__SN": 1475.7050944275436,
+    "minuslogprior": 3.5549552427244318,
+    "minuslogprior__0": 3.5120229367510403,
+    "minuslogprior__bbn": 0.042932305973391593,
+    "chi2": 1488.2956048014776,
+    "chi2__bao.desi_dr2.desi_bao_all": 12.041121204858612,
+    "chi2__sn.pantheonplusshoes": 1475.7050944275436,
+    "chi2__likelihood_cmb3_zw.CMB3ZW": 0.5493891690752915,
+    "chi2__positive_de_prior.PositiveDE": -0.0
+  },
+  "elapsed_seconds": 33.51539195800433,
+  "best_finite_candidate": {
+    "label": "cobaya_minimum",
+    "params": {
+      "H0": 69.61512543752009,
+      "ombh2": 0.022346513320168154,
+      "omch2": 0.12124170888463884,
+      "zdagger": 2.330875786242768,
+      "n": 0.041381626683467024,
+      "Mb": -19.37414839376789
+    },
+    "finite_posterior": true,
+    "minuslogpost": 747.7027576434632,
+    "chi2_data": 1488.2956048014776,
+    "chi2_components": {
+      "bao.desi_dr2.desi_bao_all": 12.041121204858612,
+      "sn.pantheonplusshoes": 1475.7050944275436,
+      "likelihood_cmb3_zw.CMB3ZW": 0.5493891690752915
+    },
+    "support_logfactor": 0.0,
+    "minuslogpriors": {
+      "0": 3.5120229367510403,
+      "bbn": 0.042932305973391593
+    },
+    "derived": {
+      "Psi": -0.8310926602280903,
+      "Atilde": 0.01146398873497611,
+      "alpha": 23.165313936281887,
+      "w0": -1.0114639887349761,
+      "omegam": 0.2976169653317265,
+      "chi2__BAO": 12.041121204858612,
+      "chi2__SN": 1475.7050944275436
+    },
+    "physically_accepted": true,
+    "Omega_DE0": 0.7023084883755887
+  },
+  "delta_minuslogpost_vs_start": -0.07557231676673837,
+  "delta_chi2_data_vs_start": -0.16646482307646693
+}

@@ -1,0 +1,74 @@
+{
+  "CAMB_version": "1.6.5",
+  "CMB_targets_R_la_omega_b": [
+    1.74963,
+    301.80845,
+    0.02237
+  ],
+  "CMB_covariance": [
+    [
+      1.5989554e-05,
+      0.00017112007,
+      -3.6311179e-07
+    ],
+    [
+      0.00017112007,
+      0.0081120845,
+      -4.9479813e-06
+    ],
+    [
+      -3.6311179e-07,
+      -4.9479813e-06,
+      2.1242182e-08
+    ]
+  ],
+  "MGCG_mapping_rounding_check": {
+    "Psi_recomputed": -0.8191191527452754,
+    "Atilde_recomputed": 0.012885100862554344,
+    "Psi_minus_stored_rounded": -2.7452753403878205e-09,
+    "Atilde_minus_stored_rounded": -1.3744565555140476e-10
+  },
+  "compiled_density_check": {
+    "tested_scale_factors": 306,
+    "minimum_abs_F": 8.191187432782243e-07,
+    "density_max_abs_error": 3.2206459721351166e-12,
+    "density_max_relative_error": 6.2399351762742215e-12,
+    "w_max_relative_error": 1.3223586033037065e-10,
+    "density_rtol": 2e-09,
+    "density_atol": 2e-10,
+    "note": "Direct compiled point values only; no pressure at F=0 or distance-accuracy claim."
+  },
+  "MGCG_zero_equals_native_LCDM": {
+    "H_max_relative_error": 0.0,
+    "D_A_max_relative_error": 0.0,
+    "CMB_observable_max_abs_error": 0.0
+  },
+  "LCDM_recorded_comparison_point": {
+    "H0": 68.693751,
+    "z_star_Hu_Sugiyama_used_by_likelihood": 1091.4083105900118,
+    "CMB_observables_R_la_omega_b": [
+      1.7411063675548588,
+      301.698780387509,
+      0.022572157
+    ],
+    "chi2_CMB_recomputed_default_accuracy": 4.600268137301734,
+    "chi2_CMB_stored_rounded_point": 4.6002659,
+    "chi2_CMB_recomputed_minus_stored": 2.237301734098196e-06,
+    "rdrag_Mpc": 147.40823136729728
+  },
+  "MGCG_recorded_comparison_point": {
+    "H0": 69.618849,
+    "z_star_Hu_Sugiyama_used_by_likelihood": 1091.9671186096036,
+    "CMB_observables_R_la_omega_b": [
+      1.7517782341545016,
+      301.82365613273925,
+      0.022354851
+    ],
+    "chi2_CMB_recomputed_default_accuracy": 0.37976895614855066,
+    "chi2_CMB_stored_rounded_point": 0.37977304,
+    "chi2_CMB_recomputed_minus_stored": -4.083851449343534e-06,
+    "rdrag_Mpc": 146.83131815645575
+  },
+  "checks_passed": true,
+  "scope": "No fit rerun; CMB residuals printed, not asserted to roundoff because saved coordinates and integration precision are finite."
+}

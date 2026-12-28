@@ -1,0 +1,6 @@
+{
+  "random_prior_domain_checks": 10000,
+  "maximum_relative_density_error": 1.031138669462942e-15,
+  "endpoint_note": "At=0,Psi<0 gives abrupt sign density away from F=0; At=Psi=0 gives native Lambda; Psi=0,At>0 gives a^(3At).",
+  "test_scope": "Independent Python transcription of algebra, not a compiled Fortran or integration test."
+}

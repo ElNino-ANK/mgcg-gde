@@ -1,0 +1,179 @@
+theory:
+  camb:
+    version: 1.6.5
+    path: <CAMB_DIR>
+    speed: 0.3
+    stop_at_error: false
+    extra_args:
+      dark_energy_model: MGCGBackground
+      num_massive_neutrinos: 1
+      mnu: 0.06
+      nnu: 3.044
+      WantCls: false
+      WantTransfer: false
+      AccuracyBoost: 3.0
+    ignore_obsolete: false
+    external_primordial_pk: false
+    use_non_linear_ratio: false
+    renames:
+      omegabh2: ombh2
+      omegach2: omch2
+      omegal: omega_de
+      omegak: omk
+      yhe: YHe
+      yheused: YHe
+      YpBBN: Y_p
+    input_params:
+    - H0
+    - ombh2
+    - omch2
+    - Psi
+    - Atilde
+    output_params:
+    - omegam
+likelihood:
+  bao.desi_dr2.desi_bao_all:
+    path: null
+    measurements_file: bao_data/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt
+    cov_file: bao_data/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt
+    rs_fid: 1
+    aliases:
+    - BAO
+    speed: 2000
+    type: BAO
+    rs_rescale: null
+    prob_dist: null
+    invcov_file: null
+    redshift: null
+    observable_1: null
+    observable_2: null
+    observable_3: null
+    grid_file: null
+    stop_at_error: false
+    version: null
+    input_params: []
+    output_params: []
+  sn.pantheonplusshoes:
+    path: null
+    dataset_file: PantheonPlus/config.dataset
+    dataset_params: null
+    aliases:
+    - PantheonPlusSHOES
+    use_abs_mag: true
+    speed: 100
+    type: SN
+    stop_at_error: false
+    version: null
+    input_params:
+    - Mb
+    output_params: []
+  likelihood_cmb3_zw.CMB3ZW:
+    type: []
+    speed: -1
+    stop_at_error: false
+    version: null
+    python_path: inference/run_checks/baseline
+    input_params: []
+    output_params: []
+  positive_de_prior.PositiveDE:
+    type: []
+    speed: -1
+    stop_at_error: true
+    version: null
+    python_path: inference/run_checks
+    input_params: []
+    output_params: []
+prior:
+  bbn: 'lambda ombh2: -0.5*((ombh2-0.0222)/0.0005)**2'
+params:
+  H0:
+    prior:
+      min: 40
+      max: 100
+    ref: 69.635223
+    proposal: 0.5
+    latex: H_0
+  ombh2:
+    prior:
+      min: 0.005
+      max: 0.1
+    ref: 0.022332801
+    proposal: 0.0002
+    latex: \omega_b
+    renames:
+    - omegabh2
+  omch2:
+    prior:
+      min: 0.01
+      max: 0.99
+    ref: 0.12125696
+    proposal: 0.002
+    latex: \omega_c
+    renames:
+    - omegach2
+  zdagger:
+    prior:
+      min: 1.0
+      max: 4.0
+    ref: 2.3497927
+    proposal: 0.2
+    latex: z_\dagger
+  n:
+    prior:
+      min: 0.0
+      max: 1.0
+    ref: 0.051673337
+    proposal: 0.03
+    latex: \zeta
+  Mb:
+    prior:
+      min: -20.0
+      max: -18.0
+    ref: -19.373405
+    proposal: 0.02
+    latex: M_b
+  Psi:
+    value: 'lambda zdagger: -1/np.log(1+zdagger)'
+    latex: \Psi
+    derived: true
+  Atilde:
+    value: 'lambda Psi, n: -Psi*n/3'
+    latex: \tilde{\mathcal{A}}
+    derived: true
+  alpha:
+    derived: 'lambda n: (1.0/n - 1.0) if n > 0 else np.inf'
+    latex: \alpha
+  w0:
+    derived: 'lambda Atilde: -1-Atilde'
+    latex: w_0
+  omegam:
+    latex: \Omega_m
+    derived: true
+  chi2__BAO:
+    latex: \chi^2_\mathrm{BAO}
+    derived: true
+  chi2__SN:
+    latex: \chi^2_\mathrm{SN}
+    derived: true
+sampler:
+  minimize:
+    method: bobyqa
+    ignore_prior: false
+    max_evals: 2000
+    best_of: 1
+    confidence_for_unbounded: 0.9999995
+    seed: 1732
+    override_scipy: null
+    override_bobyqa:
+      rhoend: 0.0001
+      seek_global_minimum: false
+      do_logging: true
+    override_iminuit: null
+    covmat: inference/run_checks/baseline/mgcg_pps_zd.covmat
+    covmat_params: null
+    version: null
+    supports_periodic_params: false
+    fallback_covmat_scale: 4
+packages_path: <PACKAGES_DIR>
+output: local_posterior
+version: 3.6.2

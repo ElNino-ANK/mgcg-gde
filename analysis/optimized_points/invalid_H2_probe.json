@@ -1,0 +1,22 @@
+{
+  "status": "returned_nonfinite",
+  "evaluation": {
+    "params": {
+      "H0": 95.0,
+      "ombh2": 0.0222,
+      "omch2": 0.02,
+      "Mb": -19.37,
+      "zdagger": 1.1,
+      "n": 0.05
+    },
+    "finite_posterior": false,
+    "minuslogpost": null,
+    "data_chi2": null,
+    "chi2_components": {
+      "bao.desi_dr2.desi_bao_all": null,
+      "sn.pantheonplusshoes": null,
+      "likelihood_cmb3_zw.CMB3ZW": null
+    },
+    "support_logfactor": null
+  }
+}

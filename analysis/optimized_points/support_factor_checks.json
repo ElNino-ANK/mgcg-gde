@@ -1,0 +1,147 @@
+{
+  "lcdm_pps": {
+    "original": {
+      "params": {
+        "H0": 68.693751,
+        "ombh2": 0.022572157,
+        "omch2": 0.1179939,
+        "Mb": -19.400078
+      },
+      "finite_posterior": true,
+      "minuslogpost": 751.5966835032453,
+      "data_chi2": 1497.812542379729,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 10.538270911175735,
+        "sn.pantheonplusshoes": 1482.6740033312515,
+        "likelihood_cmb3_zw.CMB3ZW": 4.600268137301734
+      },
+      "support_logfactor": null,
+      "Omega_DE0": 0.700673667016456,
+      "minuslogprior": [
+        2.4134106480829303,
+        0.27700166529799697
+      ]
+    },
+    "guarded": {
+      "params": {
+        "H0": 68.693751,
+        "ombh2": 0.022572157,
+        "omch2": 0.1179939,
+        "Mb": -19.400078
+      },
+      "finite_posterior": true,
+      "minuslogpost": 751.5966835032453,
+      "data_chi2": 1497.812542379729,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 10.538270911175735,
+        "sn.pantheonplusshoes": 1482.6740033312515,
+        "likelihood_cmb3_zw.CMB3ZW": 4.600268137301734
+      },
+      "support_logfactor": 0.0,
+      "Omega_DE0": 0.700673667016456,
+      "minuslogprior": [
+        2.4134106480829303,
+        0.27700166529799697
+      ]
+    },
+    "guard_effect_data_chi2": 0.0,
+    "original_minus_stored_chi2": 4.237972893861297e-05
+  },
+  "mgcg_pps_zd": {
+    "original": {
+      "params": {
+        "H0": 69.618849,
+        "ombh2": 0.022354851,
+        "omch2": 0.12109081,
+        "zdagger": 2.3899786,
+        "n": 0.047191306,
+        "Mb": -19.374243
+      },
+      "finite_posterior": true,
+      "minuslogpost": 747.7301781281163,
+      "data_chi2": 1488.3403950539266,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 11.951795152023335,
+        "sn.pantheonplusshoes": 1476.0088309457547,
+        "likelihood_cmb3_zw.CMB3ZW": 0.37976895614855066
+      },
+      "support_logfactor": null,
+      "Omega_DE0": 0.7026344672302597,
+      "minuslogprior": [
+        3.5120229367510403,
+        0.047957664401998466
+      ]
+    },
+    "guarded": {
+      "params": {
+        "H0": 69.618849,
+        "ombh2": 0.022354851,
+        "omch2": 0.12109081,
+        "zdagger": 2.3899786,
+        "n": 0.047191306,
+        "Mb": -19.374243
+      },
+      "finite_posterior": true,
+      "minuslogpost": 747.7301781281163,
+      "data_chi2": 1488.3403950539266,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 11.951795152023335,
+        "sn.pantheonplusshoes": 1476.0088309457547,
+        "likelihood_cmb3_zw.CMB3ZW": 0.37976895614855066
+      },
+      "support_logfactor": 0.0,
+      "Omega_DE0": 0.7026344672302597,
+      "minuslogprior": [
+        3.5120229367510403,
+        0.047957664401998466
+      ]
+    },
+    "guard_effect_data_chi2": 0.0,
+    "original_minus_stored_chi2": -4.946073431710829e-06
+  },
+  "negative_present_DE_regression": {
+    "unguarded": {
+      "params": {
+        "H0": 40.0,
+        "ombh2": 0.0222,
+        "omch2": 0.2,
+        "Mb": -19.37,
+        "zdagger": 2.8,
+        "n": 0.08
+      },
+      "finite_posterior": true,
+      "minuslogpost": 43472.40124443977,
+      "data_chi2": 86937.77844300603,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 11964.044440245463,
+        "sn.pantheonplusshoes": 65509.84166331121,
+        "likelihood_cmb3_zw.CMB3ZW": 9463.892339449363
+      },
+      "support_logfactor": null,
+      "Omega_DE0": -0.3930062105304571,
+      "minuslogprior": [
+        3.5120229367510403,
+        0.0
+      ]
+    },
+    "guarded": {
+      "params": {
+        "H0": 40.0,
+        "ombh2": 0.0222,
+        "omch2": 0.2,
+        "Mb": -19.37,
+        "zdagger": 2.8,
+        "n": 0.08
+      },
+      "finite_posterior": false,
+      "minuslogpost": null,
+      "data_chi2": null,
+      "chi2_components": {
+        "bao.desi_dr2.desi_bao_all": 11964.044440245463,
+        "sn.pantheonplusshoes": 65509.84166331121,
+        "likelihood_cmb3_zw.CMB3ZW": 9463.892339449363
+      },
+      "support_logfactor": null
+    }
+  }
+}

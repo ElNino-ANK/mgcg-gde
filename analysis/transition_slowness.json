@@ -1,0 +1,75 @@
+{
+  "posterior": {
+    "chain": "mgcg_pps_zd.1.txt",
+    "rows_raw": 50880,
+    "rows_retained": 35616,
+    "weight_retained": 136702.0,
+    "zeta_q25_q75_q95": [
+      0.0441109603,
+      0.12392973833333333,
+      0.196906019
+    ],
+    "zdagger_q05": 2.38303731625,
+    "rapidity_q05": 5.078564916799217,
+    "active_mass_lead_efolds_q95": 0.0984530095,
+    "pearson": {
+      "zeta_H0": 0.6537295104314649,
+      "zeta_Omega_m0": -0.5066125438735678,
+      "Omega_m0_H0": -0.9005720145486786,
+      "zeta_omega_m": 0.21788743461847193,
+      "zeta_zdagger": 0.2992268099613052,
+      "zdagger_H0": -0.1369881112815123,
+      "H0_chi2_BAO": 0.6652062629209867,
+      "H0_chi2_PLK18": 0.04053202501278036
+    },
+    "partial_pearson_zeta_H0_given_zdagger": 0.7350082958243419,
+    "omega_m_fractional_sd": 0.0059621110316050415,
+    "zeta_quartile_conditional_medians": {
+      "fastest": {
+        "H0_median": 69.29862,
+        "Omega_m0_median": 0.297963154
+      },
+      "slowest": {
+        "H0_median": 70.023227,
+        "Omega_m0_median": 0.29278351999999996
+      }
+    },
+    "minimum_sampled_chi2_BAO_plus_PLK18_in_H0_bins_halfwidth_0.2": {
+      "69": 10.6397743198,
+      "71": 15.627525480000001
+    },
+    "minimum_sampled_chi2_data_at_zeta_lt_0.005": 1489.2644
+  },
+  "local_posterior_points": {
+    "selected_start": {
+      "lcdm_pps": "best_chain_posterior",
+      "mgcg_pps_zd": "best_chain_posterior"
+    },
+    "chi2_data_at_selected_points": {
+      "lcdm_pps": 1497.6894379598898,
+      "mgcg_pps_zd": 1488.2956048014776
+    },
+    "delta_chi2_data_MGCG_minus_LCDM": -9.393833158412235,
+    "delta_chi2_components_MGCG_minus_LCDM": {
+      "bao.desi_dr2.desi_bao_all": 1.6640740015152158,
+      "sn.pantheonplusshoes": -6.441888788262531,
+      "likelihood_cmb3_zw.CMB3ZW": -4.616018371664882
+    }
+  },
+  "fixed_zdagger_3_lower_amplitude_distance_matched_roots": [
+    {
+      "zeta": 0.0,
+      "H0": 68.23083072344195,
+      "Omega_m0": 0.3074678386745375
+    },
+    {
+      "zeta": 0.07692307692307693,
+      "H0": 68.94343689788504,
+      "Omega_m0": 0.30114465107376037
+    }
+  ],
+  "delta_DM_Mpc_at_abrupt_H0_gradual_minus_abrupt": {
+    "z_3": 29.359640127550847,
+    "z_1090": 26.30307671018818
+  }
+}

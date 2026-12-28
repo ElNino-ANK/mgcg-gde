@@ -1,0 +1,29 @@
+{
+  "sampler": {
+    "minimize": {
+      "method": "bobyqa",
+      "ignore_prior": false,
+      "best_of": 1,
+      "seed": 1732,
+      "max_evals": 2000,
+      "covmat": "inference/run_checks/baseline/mgcg_pps_zd.covmat",
+      "override_bobyqa": {
+        "rhoend": 0.0001,
+        "seek_global_minimum": false,
+        "do_logging": true
+      }
+    }
+  },
+  "seed": {
+    "label": "best_chain_posterior",
+    "params": {
+      "H0": 69.635223,
+      "ombh2": 0.022332801,
+      "omch2": 0.12125696,
+      "zdagger": 2.3497927,
+      "n": 0.051673337,
+      "Mb": -19.373405
+    }
+  },
+  "model": "mgcg_pps_zd"
+}
